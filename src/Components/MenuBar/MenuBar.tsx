@@ -35,7 +35,10 @@ export const MenuBar: FC = () => {
     const isDark = state.theme === "dark" || (state.theme === "system" && prefersDark);
 
     const toggleTheme = () => {
-        dispatch?.({ type: "set", payload: { theme: isDark ? "light" : "dark" } });
+        // Choosing the theme the browser already prefers returns to following the browser,
+        // so the site keeps up with later system changes instead of staying fixed.
+        const wantDark = !isDark;
+        dispatch?.({ type: "set", payload: { theme: wantDark === prefersDark ? "system" : wantDark ? "dark" : "light" } });
     };
 
     const toggleLang = () => {
