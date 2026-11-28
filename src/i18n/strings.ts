@@ -20,6 +20,16 @@ const en = {
     "home.about2": "Most of these are first attempts. Each page says what went wrong as well as what worked.",
     "home.elsewhere": "Elsewhere",
 
+    "contact.title": "Get in touch",
+    "contact.lede": "Questions about a build, or something you'd like to make together? Send me a message.",
+    "contact.name": "Name",
+    "contact.email": "Email",
+    "contact.message": "Message",
+    "contact.send": "Send message",
+    "contact.sending": "Sending…",
+    "contact.success": "Thanks! Your message is on its way.",
+    "contact.error": "Something went wrong. Please try again, or reach me on LinkedIn.",
+
     "category.All": "All",
     "category.Woodworking": "Woodworking",
     "category.Electronics": "Electronics",
@@ -56,6 +66,16 @@ const nl: Record<StringKey, string> = {
     "home.about1": "Ik ben Regev Tal-Snijder: softwareontwikkelaar, hobbyhoutbewerker en knutselaar. Het begon met een verrot balkonterras en daarna ben ik doorgegaan: plantenbakken, een voerstandaard voor de honden, breadboardcomputers en alles wat een 3D-printer kan maken.",
     "home.about2": "De meeste zijn eerste pogingen. Op elke pagina staat wat er misging en wat wel werkte.",
     "home.elsewhere": "Elders",
+
+    "contact.title": "Neem contact op",
+    "contact.lede": "Een vraag over een project, of iets wat je samen wilt maken? Stuur me een bericht.",
+    "contact.name": "Naam",
+    "contact.email": "E-mail",
+    "contact.message": "Bericht",
+    "contact.send": "Verstuur bericht",
+    "contact.sending": "Versturen…",
+    "contact.success": "Bedankt! Je bericht is onderweg.",
+    "contact.error": "Er ging iets mis. Probeer het opnieuw, of bereik me via LinkedIn.",
 
     "category.All": "Alles",
     "category.Woodworking": "Houtbewerking",

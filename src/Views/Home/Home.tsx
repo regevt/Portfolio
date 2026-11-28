@@ -5,6 +5,7 @@ import { Link, useLocation } from "react-router-dom";
 import { Pages } from "../../Pages"
 import { Footer } from "../../Components/Footer/Footer";
 import { useLocale } from "../../hooks/useLocale";
+import { ContactForm } from "../../Components/ContactForm/ContactForm";
 
 const ALL = "All";
 
@@ -64,11 +65,21 @@ export const Home: FC = () => {
                     <p>{t("home.about1")}</p>
                     <p className="soft">{t("home.about2")}</p>
                 </div>
-                <div id="contact" className="contact">
+                <div className="contact">
                     <span className="label">{t("home.elsewhere")}</span>
                     <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/regev-tal/">LinkedIn ↗</a>
                     <a target="_blank" rel="noreferrer" href="https://github.com/regevt">GitHub ↗</a>
                 </div>
+            </div>
+        </section>
+
+        <section id="contact" className="wrap contact-section">
+            <div className="contact-content">
+                <div className="contact-intro">
+                    <h2>{t("contact.title")}</h2>
+                    <p>{t("contact.lede")}</p>
+                </div>
+                <ContactForm />
             </div>
         </section>
         <Footer />

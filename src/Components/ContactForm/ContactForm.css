@@ -1,0 +1,111 @@
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .field-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+
+        .field {
+            flex: 1 1 220px;
+        }
+    }
+
+    .field {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        min-width: 0;
+
+        span {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--faint);
+        }
+    }
+
+    input,
+    textarea {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid var(--chip-line);
+        border-radius: 10px;
+        background-color: var(--surface);
+        color: var(--fg);
+        font-family: var(--font-body);
+        /* 16px or more stops iOS Safari zooming in on focus. */
+        font-size: 16px;
+        line-height: 1.5;
+
+        &:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 1px;
+            border-color: transparent;
+        }
+
+        &:disabled {
+            opacity: 0.6;
+        }
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: 140px;
+    }
+
+    .botcheck {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .form-footer {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 20px;
+    }
+
+    .send {
+        min-height: 44px;
+        padding: 10px 24px;
+        border: 1px solid var(--inverse-bg);
+        border-radius: 999px;
+        background-color: var(--inverse-bg);
+        color: var(--inverse-fg);
+        font-family: var(--font-body);
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+
+        &:hover:not(:disabled) {
+            background-color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        &:disabled {
+            cursor: default;
+            opacity: 0.7;
+        }
+    }
+
+    .form-status {
+        margin: 0;
+        font-size: 15px;
+
+        &.success {
+            color: var(--accent);
+        }
+
+        &.error {
+            color: var(--soft);
+        }
+    }
+}

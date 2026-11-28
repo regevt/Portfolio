@@ -110,6 +110,53 @@
         }
     }
 
+    .contact-section {
+        margin-bottom: 96px;
+
+        @media only screen and (width <=900px) {
+            margin-bottom: 64px;
+        }
+
+        @media only screen and (width <=640px) {
+            margin-bottom: 48px;
+        }
+
+        .contact-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px 48px;
+            padding-top: 48px;
+            border-top: 1px solid var(--line);
+
+            > .contact-form {
+                flex: 3 1 420px;
+                min-width: 0;
+            }
+        }
+
+        .contact-intro {
+            flex: 1 1 220px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            h2 {
+                margin: 0;
+                font-family: var(--font-display);
+                font-weight: 800;
+                font-size: clamp(30px, 4vw, 40px);
+                line-height: 1.05;
+                letter-spacing: -0.03em;
+            }
+
+            p {
+                margin: 0;
+                color: var(--soft);
+                max-width: 32ch;
+            }
+        }
+    }
+
     .about {
         margin-top: 128px;
         margin-bottom: 96px;
