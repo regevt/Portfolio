@@ -17,11 +17,11 @@ export function useLocale() {
     /** Choose between inline English and Dutch content. */
     const pick = useCallback(<T,>(en: T, nl: T): T => (current === lang.NL ? nl : en), [current]);
 
-    /** Category label. Unknown categories are shown as they are. */
-    const category = useCallback((name: string) => {
-        const key = `category.${name}` as StringKey;
+    /** Tag label. Unknown tags are shown as they are. */
+    const tag = useCallback((name: string) => {
+        const key = `tag.${name}` as StringKey;
         return strings[current][key] ?? name;
     }, [current]);
 
-    return { lang: current, t, pick, category };
+    return { lang: current, t, pick, tag };
 }

@@ -9,7 +9,7 @@ export interface CardProps {
 }
 
 export const Card: FC<CardProps> = ({ project }) => {
-    const { pick, category } = useLocale();
+    const { pick, tag } = useLocale();
     const spec = project.specs?.map(s => pick(s.value, s.valueNL || s.value)).join(" · ");
     const title = pick(project.titleEN, project.titleNL || project.titleEN);
     const description = pick(project.descriptionEN, project.descriptionNL || project.descriptionEN);
@@ -20,7 +20,9 @@ export const Card: FC<CardProps> = ({ project }) => {
         </div>
         <div className="card-title-row">
             <h2 className="card-title">{title}</h2>
-            <span className="card-category">{category(project.category)}</span>
+            <ul className="card-tags">
+                {project.tags.map(name => <li key={name}>{tag(name)}</li>)}
+            </ul>
         </div>
         {description && <p className="card-description">{description}</p>}
         {spec && <span className="card-spec">{spec}</span>}

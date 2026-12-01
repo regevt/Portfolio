@@ -8,7 +8,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-    { id: 3, projectName: "stargate", image: "gate_in_display.jpg", category: "3D printing" },
+    { id: 3, projectName: "stargate", image: "gate_in_display.jpg", tags: ["3D printing", "Electronics"] },
     strings.en.card,
     strings.nl.card
 );

@@ -11,22 +11,22 @@ const ALL = "All";
 
 export const Home: FC = () => {
     const location = useLocation();
-    const [category, setCategory] = useState(ALL);
-    const { t, category: categoryLabel } = useLocale();
+    const [selectedTag, setSelectedTag] = useState(ALL);
+    const { t, tag: tagLabel } = useLocale();
 
-    const categories = useMemo(() => {
-        const names = Array.from(new Set(Pages.map(p => p.data.category)));
+    const tags = useMemo(() => {
+        const names = Array.from(new Set(Pages.flatMap(p => p.data.tags)));
         return [ALL, ...names].map(name => ({
             name,
-            count: name === ALL ? Pages.length : Pages.filter(p => p.data.category === name).length,
+            count: name === ALL ? Pages.length : Pages.filter(p => p.data.tags.includes(name)).length,
         }));
     }, []);
 
     const cards = useMemo(() => {
         return Pages
-            .filter(proj => category === ALL || proj.data.category === category)
+            .filter(proj => selectedTag === ALL || proj.data.tags.includes(selectedTag))
             .map(proj => <Link to={`project/${proj.data.id}`} key={proj.data.projectName}><Card project={proj.data} /></Link>)
-    }, [category])
+    }, [selectedTag])
 
     useEffect(() => {
         const section = (location.state as { section?: string } | null)?.section;
@@ -39,17 +39,16 @@ export const Home: FC = () => {
 
     return <main className="home">
         <section className="wrap intro">
-            <span className="eyebrow">{t("home.eyebrow", { count: Pages.length })}</span>
             <h1>{t("home.title")}</h1>
             <p className="lede">{t("home.lede")}</p>
         </section>
 
         <section id="projects" className="wrap projects">
             <div className="chips" role="group" aria-label={t("home.filter")}>
-                {categories.map(c =>
-                    <button type="button" key={c.name} className="chip" aria-pressed={category === c.name}
-                        onClick={() => setCategory(c.name)}>
-                        {categoryLabel(c.name)}<span className="count">{c.count}</span>
+                {tags.map(c =>
+                    <button type="button" key={c.name} className="chip" aria-pressed={selectedTag === c.name}
+                        onClick={() => setSelectedTag(c.name)}>
+                        {tagLabel(c.name)}<span className="count">{c.count}</span>
                     </button>
                 )}
             </div>

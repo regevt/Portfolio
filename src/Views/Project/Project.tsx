@@ -55,7 +55,7 @@ export interface ProjectProps extends PropsWithChildren {
 
 export const Project: FC<ProjectProps> = ({ children }) => {
     const params = useParams();
-    const { t, pick, category } = useLocale();
+    const { t, pick, tag } = useLocale();
     const titleOf = (project: ProjectData) => pick(project.titleEN, project.titleNL || project.titleEN);
 
     const [isOpen, setIsOpen] = useState(false);
@@ -238,7 +238,7 @@ export const Project: FC<ProjectProps> = ({ children }) => {
         <main className="project">
             <div className="wrap project-head">
                 <Link className="back" to="/" state={{ section: "projects" }}>{t("project.back")}</Link>
-                {data?.category && <span className="eyebrow">{category(data.category)}</span>}
+                {data?.tags.length ? <span className="eyebrow">{data.tags.map(tag).join(" · ")}</span> : null}
             </div>
 
             <div className="description" ref={contentRef} onClick={handleContentClick}>

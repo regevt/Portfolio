@@ -7,7 +7,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-    { id: 6, projectName: "8bit", image: "1.JPG", category: "Electronics" },
+    { id: 6, projectName: "8bit", image: "1.JPG", tags: ["Electronics"] },
     strings.en.card,
     strings.nl.card
 );

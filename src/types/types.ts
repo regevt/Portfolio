@@ -13,7 +13,8 @@ export interface Project {
     descriptionNL: string;
     projectName: string;
     image: string;
-    category: string;
+    /** Used to filter projects on the home page. A project can have several. */
+    tags: string[];
     specs?: Spec[];
 }
 

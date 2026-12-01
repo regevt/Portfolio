@@ -41,13 +41,24 @@
         letter-spacing: -0.02em;
     }
 
-    .card-category {
+    .card-tags {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 2px 10px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
         font-family: var(--font-mono);
         font-size: 11px;
         letter-spacing: 0.08em;
         text-transform: uppercase;
         color: var(--accent);
-        white-space: nowrap;
+        text-align: right;
+
+        li {
+            white-space: nowrap;
+        }
     }
 
     .card-description {

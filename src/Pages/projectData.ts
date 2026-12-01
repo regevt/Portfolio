@@ -7,7 +7,7 @@ export interface CardStrings {
     specs: { label: string; value: string }[];
 }
 
-type ProjectBase = Pick<Project, "id" | "projectName" | "image" | "category">;
+type ProjectBase = Pick<Project, "id" | "projectName" | "image" | "tags">;
 
 /** Builds a project's data from its fixed fields and its English and Dutch card text. */
 export const projectData = (base: ProjectBase, en: CardStrings, nl: CardStrings): Project => ({
