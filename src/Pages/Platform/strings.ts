@@ -22,18 +22,19 @@ const en = {
 const nl: typeof en = {
     card: {
         title: "Voerstandaard voor de honden",
-        description: "Een verhoogde voerbak voor Star en Ivy. Goniometrie, daar zijn we weer.",
+        description: "Een verhoogde voerbak voor mijn honden.",
         specs: [
             { label: "Hout", value: "Pallethout" },
-            { label: "Pootshoek", value: "110°" },
             { label: "Afwerking", value: "Lijnolie" },
         ],
     },
-    title: "Goniometrie, daar zijn we weer",
+    title: "Aandacht voor detail is alles",
     paragraphs: [
         "Ik heb twee [Italiaanse windhondjes](https://nl.wikipedia.org/wiki/Italiaans_windhondje), Star (grijs) en Ivy (zwart), en ik wilde een standaard voor hun eten en drinken maken.",
-        "Voor dit project gebruikte ik gerecycled pallethout dat ik had overgehouden aan een grote, zware bestelling. Ik zaagde het hout op lengte en schaafde het tot alles vlak en even dik was. Daarna lijmde ik het tot één grote plaat, die ik later in de drie planken zaagde waaruit de standaard bestaat.",
+        "Voor dit project gebruikte ik gerecycled pallethout dat bij een grote, zware bestelling van ons was meegekomen. Ik zaagde het hout op lengte en schaafde het tot alles vlak en even dik was. Daarna lijmde ik het tot één grote plaat, die ik later in de drie planken zaagde, waarbij ik de houtnerf mooi liet doorlopen.",
         "De poten moesten onder een hoek van 110 graden worden gelijmd. Ik had sinds de middelbare school geen goniometrie meer gedaan, dus ik experimenteerde met restjes hout tot ik de juiste hoek voor de verstekzaag had gevonden.",
+        `Na het lijmen voelde het wat wiebelig aan, en ik was bang dat het het gewicht van het eten en drinken, en misschien ook de honden, niet zou houden.
+         Daarom voegde ik voor en achter horizontale verstevigingslatten toe. Achteraf gezien hadden die al in het oorspronkelijke ontwerp moeten zitten, al was het maar omdat het er veel beter uitziet`,
         "Als afwerking gebruikte ik lijnolie, omdat die waterafstotend en voedselveilig is.",
     ],
     alt: "De voerstandaard voor de honden",

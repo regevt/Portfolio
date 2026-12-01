@@ -19,7 +19,7 @@ const en = {
     title: "6502 computer",
     paragraphs: [
         `After failing with the 8bit computer I switched to Ben Eater other video series, 
-        **[Build a 65x02-based computer from scratch](${YOUTUBE}), this time I bought the kit directly from his **[site](${SITE}).`,
+        **[Build a 65x02-based computer from scratch](${YOUTUBE})**, this time I bought the kit directly from his **[site](${SITE})**.`,
         `By the end of the series I have a working computer with serial communication and WozMon running`
     ],
     paragraphs2: [
@@ -45,18 +45,31 @@ const nl: typeof en = {
         description: "Een 6502-computer op breadboards, met een lcd-scherm en een seriële poort.",
         specs: [
             { label: "CPU", value: "6502" },
-            { label: "Scherm", value: "16×2 lcd" },
-            { label: "I/O", value: "DB9 serieel" },
+            { label: "Scherm", value: "VGA" },
+            { label: "I/O", value: "Serieel, PS/2" },
         ],
     },
     title: "6502-computer",
     paragraphs: [
-        "[Placeholder: waarom je een 6502-computer bouwde, en wat je volgde of zelf ontwierp.]",
-        "[Placeholder: hoe het bouwen ging, wat er kapotging, en wat je anders zou doen.]",
+        `Nadat het me met de 8-bitcomputer niet lukte, stapte ik over op de andere videoserie van Ben Eater, 
+        **[Build a 65x02-based computer from scratch](${YOUTUBE})**. Deze keer kocht ik de kit rechtstreeks via zijn **[site](${SITE})**.`,
+        `Aan het einde van de serie had ik een werkende computer met seriële communicatie, waarop WozMon draaide`
     ],
-    paragraphs2: [],
+    paragraphs2: [
+        `De videoserie was heel goed en leerzaam, maar uiteindelijk was ik hem ontgroeid en wilde ik de computer overzetten op een nettere, permanente printplaat`,
+        `Omdat ik nul ervaring heb met het ontwerpen van printplaten, zocht ik er online een, en ik vond het printplaatontwerp van **[mike42](${MIKE})**. Het lijkt redelijk op het ontwerp van Ben en heeft een aantal voordelen:\n
+        - Spanningsregeling met een lineaire 5V-regelaar
+        - Een resetcircuit met vertraging, zodat de CPU kan stabiliseren
+        - Hoge/lage ROM
+        - Eén gedeelde oscillator van 1,8432 MHz voor de 65c02 en de ACIA-chip
+        - Een ZIF-voet (zero insertion force)
+        - Een veel kleiner formaat`,
+        `Voor de ROM koos ik **[EhBasic (Enhanced BASIC)](${BASIC})** in plaats van Bens **[MSBASIC](${MSBASIC})** en de originele software van Mike42.
+         Sindsdien heb ik die natuurlijk aangepast, zodat hij werkt met mijn PS/2-toetsenbord en mijn VGA-videokaart op basis van een Raspberry Pi Pico, gebaseerd op de **[JJ6502](${VGA})**, en heb ik een begin gemaakt met ondersteuning voor SD-kaarten.
+         De code voor de ROM's staat **[hier](${GIT})**`
+    ],
     firstBreadboardAlt: "Het eerste 6502-breadboard",
-    computerAlt: "De 6502-computer met lcd-scherm en seriële poort",
+    computerAlt: "De 6502-computer op een eigen printplaat",
 };
 
 export const strings = { en, nl };

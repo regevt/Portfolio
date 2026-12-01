@@ -31,11 +31,11 @@ const en = {
 const nl: typeof en = {
     card: {
         title: "Stargate",
-        description: "De printbare gate van The Stargate Project, met een dial home device dat oplicht.",
+        description: "Een printbare 'werkende' Stargate, met een dial home device.",
         specs: [
             { label: "Bouw", value: "3D-geprint" },
-            { label: "Elektronica", value: "PCBWay PCB" },
-            { label: "Afwerking", value: "Drybrushed voetstuk" },
+            { label: "Elektronica", value: "Printplaten en motoren" },
+            { label: "Afwerking", value: "Verschillende verftechnieken" },
         ],
     },
     title: "3D-geprinte Stargate",

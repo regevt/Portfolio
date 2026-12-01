@@ -30,17 +30,22 @@ const nl: typeof en = {
         title: "8-bitcomputer",
         description: "Een breadboardcomputer van logische chips, module voor module gebouwd.",
         specs: [
-            { label: "Logica", value: "74-serie chips" },
-            { label: "Uitvoer", value: "7-segmentdisplay" },
+            { label: "Bouw", value: "Breadboard" },
+            { label: "Elektronica", value: "74-serie chips" },
         ],
     },
     title: "8-bit breadboardcomputer",
     paragraphs: [
-        "[Placeholder: hoe je met een 8-bitcomputer begon, en welke modules hij heeft.]",
-        "[Placeholder: de moeilijkste module om werkend te krijgen, en wat je daarvan leerde.]",
+        `Een paar jaar geleden kwam ik een **[YouTube-playlist van Ben Eater](${YOUTUBE})** tegen over het bouwen van een CPU op een breadboard, en de projecten fascineerden me\n
+        Omdat ik het grootste deel van mijn werkdagen als front-end developer met TypeScript werk, en daarvoor met C#, was het interessant om te leren hoe een CPU 'van binnenuit' werkt, bij wijze van spreken`,
+        `Ik ging de onderdelen op zijn **[site](${BENSITE})** langs en besloot ze zelf in te kopen`,
+        "Ben is een heel goede leraar en ik heb veel geleerd tijdens het bouwen van dit project",
     ],
-    secondTitle: "Not all projects succeeds",
-    paragraphs2: [],
+    secondTitle: "Niet elk project lukt",
+    paragraphs2: [
+        `Omdat ik de onderdelen zelf inkocht, ontdekte ik al snel dat er verschillen zijn tussen de verschillende typen 74xx-chips\n
+        Ik had een probleem met de teller dat ik maar niet opgelost kreeg, en uiteindelijk besloot ik ermee te stoppen en door te gaan met een nieuw project: een 6502-computer`,
+    ],
     computerAlt: "De 8-bitcomputer op breadboards",
     moduleAlt: "Module van de 8-bitcomputer",
 };
