@@ -22,9 +22,9 @@ export const Stargate: FC = () => {
         <div className="page">
             <h1 className="title">{s.title}</h1>
             <Specs items={Data.specs} />
-            <p><RichText text={s.intro} /></p>
-            <img alt={s.finishedAlt} src="/images/stargate/finished_gate.jpg" />
-            <p><RichText text={s.printing} /></p>
+            <RichText text={s.intro} />
+            <img alt={s.finishedAlt} src="images/stargate/finished_gate.jpg" />
+            <RichText text={s.printing} />
             <iframe
                 width={isMobile ? "380" : "560"}
                 height={isMobile ? "" : "315"}
@@ -34,10 +34,10 @@ export const Stargate: FC = () => {
                 referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
             ></iframe>
-            <p><RichText text={s.dhd} /></p>
-            <img alt={s.dhdAlt} src="/images/stargate/dhd.jpg" />
-            <p><RichText text={s.painting} /></p>
-            <img alt={s.displayAlt} src="/images/stargate/gate_in_display.jpg" />
+            <RichText text={s.dhd} />
+            <img alt={s.dhdAlt} src="images/stargate/dhd.jpg" />
+            <RichText text={s.painting} />
+            <img alt={s.displayAlt} src="images/stargate/gate_in_display.jpg" />
         </div>
     )
 }

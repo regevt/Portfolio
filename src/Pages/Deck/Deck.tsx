@@ -21,13 +21,13 @@ export const Deck: FC = () => {
          <h1 className="title">{s.title}</h1>
          <Specs items={Data.specs} />
          <div>
-            {s.paragraphs.map((text, i) => <p key={i}><RichText text={text} /></p>)}
+            {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
          </div>
          <div className="imageGrid">
-            <img alt="" src="/images/deck/0.png" />
-            <img alt="" src="/images/deck/2.jpg" />
-            <img alt="" src="/images/deck/frame.jpg" />
-            <img alt="" src="/images/deck/struts.jpg" />
+            <img alt="" src="images/deck/0.png" />
+            <img alt="" src="images/deck/2.jpg" />
+            <img alt="" src="images/deck/frame.jpg" />
+            <img alt="" src="images/deck/struts.jpg" />
          </div>
       </div>
    )

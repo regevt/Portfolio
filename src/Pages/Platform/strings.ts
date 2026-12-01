@@ -1,18 +1,19 @@
 const en = {
     card: {
         title: "Dog bowl platform",
-        description: "A raised feeder for Star and Ivy. Trigonometry, we meet again.",
+        description: "A raised feeder for my dogs.",
         specs: [
             { label: "Wood", value: "Pallet wood" },
-            { label: "Leg angle", value: "110°" },
             { label: "Finish", value: "Linseed oil" },
         ],
     },
-    title: "Trigonometry, we meet again",
+    title: "Attention to details is everything",
     paragraphs: [
         "I have two [Italian greyhounds](https://en.wikipedia.org/wiki/Italian_Greyhound), Star (grey) and Ivy (black), and I wanted to make them a platform for their food and water.",
-        "For this project I used recycled pallet wood that came with a big, heavy order. I cut the wood to length and planed it until it was all flat and the same thickness. Then I glued it into one big board, which I later cut into the three planks that make up the platform.",
+        "For this project I used recycled pallet wood that came with a big and heavy order we made. I cut the wood to length and planed it until it was all flat and the same thickness. Then I glued them into one big board, which I later cut into the three planks while keeping the grain pattern aligned.",
         "The project required gluing the legs at an angle of 110 degrees. I hadn't done trigonometry since high school, so I experimented on the offcuts to home in on the correct angle for the mitre saw.",
+        `after gluing the part it felt a bit flimsy and I worried that with the weight of the food and water plus maybe the dogs it will not hold.
+         I decided to add horizontal braces in the front and back, in retrospective it should have been in the original design if anything just because it looks much better`,
         "For the finish I used linseed oil, because it's water-resistant and food-safe.",
     ],
     alt: "The dog bowl platform",

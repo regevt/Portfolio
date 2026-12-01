@@ -43,6 +43,8 @@ const en = {
     "lightbox.expanded": "Expanded view",
     "lightbox.previous": "Previous photo",
     "lightbox.next": "Next photo",
+    "code.more": "Show all {count} lines",
+    "code.less": "Show less",
 };
 
 export type StringKey = keyof typeof en;
@@ -90,6 +92,8 @@ const nl: Record<StringKey, string> = {
     "lightbox.expanded": "Vergrote weergave",
     "lightbox.previous": "Vorige foto",
     "lightbox.next": "Volgende foto",
+    "code.more": "Toon alle {count} regels",
+    "code.less": "Toon minder",
 };
 
 export const strings: Record<lang, Record<StringKey, string>> = {

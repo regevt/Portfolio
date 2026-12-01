@@ -21,8 +21,8 @@ export const Pages = [
     { Page: Planters, data: plantersData },
     { Page: Stargate, data: stargateData },
     { Page: Platform, data: platformData },
-    { Page: Computer6502, data: computer6502Data },
     { Page: EightBit, data: eightBitData },
+    { Page: Computer6502, data: computer6502Data },
     { Page: Cnc, data: cncData },
     { Page: Metronome, data: metronomeData },
     { Page: HexLights, data: hexLightsData }

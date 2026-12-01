@@ -21,13 +21,13 @@ export const Metronome: FC = () => {
             <h1 className="title">{s.title}</h1>
             <Specs items={Data.specs} />
             <div>
-                {s.paragraphs.map((text, i) => <p key={i}><RichText text={text} /></p>)}
+                {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
-            <img alt={s.animationAlt} src="/images/metronome/ezgif-4ea9fd2f5c2305e8.gif" />
+            <img alt={s.animationAlt} src="images/metronome/ezgif-4ea9fd2f5c2305e8.gif" />
             <div className="imageGrid">
-                <img alt={s.finishedAlt} src="/images/metronome/IMG_0044_still.jpeg" />
-                <img alt={s.caseFrontAlt} src="/images/metronome/IMG_0051.jpg" />
-                <img alt={s.caseBackAlt} src="/images/metronome/IMG_0052.jpg" />
+                <img alt={s.finishedAlt} src="images/metronome/IMG_0044_still.jpeg" />
+                <img alt={s.caseFrontAlt} src="images/metronome/IMG_0051.jpg" />
+                <img alt={s.caseBackAlt} src="images/metronome/IMG_0052.jpg" />
             </div>
         </div>
     )

@@ -21,14 +21,18 @@ export const EightBit: FC = () => {
             <h1 className="title">{s.title}</h1>
             <Specs items={Data.specs} />
             <div>
-                {s.paragraphs.map((text, i) => <p key={i}><RichText text={text} /></p>)}
+                {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
+            </div>
+            <h2 className="title">{s.secondTitle}</h2>
+            <div>
+                {s.paragraphs2.map((text, i) => <RichText key={i} text={text} />)}
             </div>
             <div className="imageGrid">
-                <img alt={s.computerAlt} src="/images/8bit/1.JPG" />
-                <img alt={s.moduleAlt} src="/images/8bit/2.jpg" />
-                <img alt={s.moduleAlt} src="/images/8bit/3.jpeg" />
-                <img alt={s.moduleAlt} src="/images/8bit/4.jpg" />
-                <img alt={s.moduleAlt} src="/images/8bit/5.jpg" />
+                <img alt={s.computerAlt} src="images/8bit/1.JPG" />
+                <img alt={s.moduleAlt} src="images/8bit/2.jpg" />
+                <img alt={s.moduleAlt} src="images/8bit/3.jpeg" />
+                <img alt={s.moduleAlt} src="images/8bit/4.jpg" />
+                <img alt={s.moduleAlt} src="images/8bit/5.jpg" />
             </div>
         </div>
     )

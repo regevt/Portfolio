@@ -21,11 +21,11 @@ export const Platform: FC = () => {
             <h1 className="title">{s.title}</h1>
             <Specs items={Data.specs} />
             <div>
-                {s.paragraphs.map((text, i) => <p key={i}><RichText text={text} /></p>)}
+                {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
             <div style={{ marginTop: "30px" }}>
-                <img alt={s.alt} src="/images/platform/platform.jpg" />
-                {/* <img alt="Star and Ivy" src="/images/platform/dogs.jpeg" /> */}
+                <img alt={s.alt} src="images/platform/platform.jpg" />
+                {/* <img alt="Star and Ivy" src="images/platform/dogs.jpeg" /> */}
             </div>
         </div>
     )

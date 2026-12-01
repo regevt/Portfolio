@@ -6,11 +6,11 @@ const ASSEMBLY = "https://www.youtube.com/watch?v=ElTCFurf5us";
 const en = {
     card: {
         title: "Stargate",
-        description: "The Stargate Project's printable gate, with a dial home device that lights up.",
+        description: "Printable 'working' Stargate, with a dial home device.",
         specs: [
             { label: "Build", value: "3D printed" },
-            { label: "Electronics", value: "PCBWay PCB" },
-            { label: "Finish", value: "Dry-brushed base" },
+            { label: "Electronics", value: "PCBs & motors" },
+            { label: "Finish", value: "Various painting technics" },
         ],
     },
     title: "3D printed Stargate",

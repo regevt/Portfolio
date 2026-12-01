@@ -21,16 +21,16 @@ export const Planters: FC = () => {
             <h1 className="title">{s.title}</h1>
             <Specs items={Data.specs} />
             <div>
-                {s.paragraphs.map((text, i) => <p key={i}><RichText text={text} /></p>)}
+                {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
             <div style={{ marginTop: "30px" }}>
-                <img alt={s.firstAlt} src="/images/planters/planter1.jpg" />
+                <img alt={s.firstAlt} src="images/planters/planter1.jpg" />
             </div>
 
             <h2 className="title">{s.secondTitle}</h2>
-            <p><RichText text={s.second} /></p>
+            <RichText text={s.second} />
             <div style={{ marginTop: "30px" }}>
-                <img alt={s.secondAlt} src="/images/planters/planter2.jpg" />
+                <img alt={s.secondAlt} src="images/planters/planter2.jpg" />
             </div>
         </div>
     )

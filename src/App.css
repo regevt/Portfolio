@@ -19,6 +19,13 @@
   --hover: #F6B48C;
   --inverse-bg: #F2E6D8;
   --inverse-fg: #1C1611;
+  --syntax-keyword: #E8956A;
+  --syntax-string: #B5C77A;
+  --syntax-number: #E0B062;
+  --syntax-comment: #9C8873;
+  --syntax-title: #8EC1C9;
+  --syntax-builtin: #C7A2D6;
+  --syntax-meta: #D98E8E;
   color-scheme: dark;
 }
 
@@ -37,6 +44,13 @@
     --hover: #8A3A1A;
     --inverse-bg: #241A11;
     --inverse-fg: #FBF7F2;
+    --syntax-keyword: #A4461F;
+    --syntax-string: #4F6A24;
+    --syntax-number: #875810;
+    --syntax-comment: #7A6550;
+    --syntax-title: #2C6873;
+    --syntax-builtin: #7A4A8F;
+    --syntax-meta: #933C3C;
     color-scheme: light;
   }
 }
@@ -55,6 +69,13 @@
   --hover: #8A3A1A;
   --inverse-bg: #241A11;
   --inverse-fg: #FBF7F2;
+  --syntax-keyword: #A4461F;
+  --syntax-string: #4F6A24;
+  --syntax-number: #875810;
+  --syntax-comment: #7A6550;
+  --syntax-title: #2C6873;
+  --syntax-builtin: #7A4A8F;
+  --syntax-meta: #933C3C;
   color-scheme: light;
 }
 

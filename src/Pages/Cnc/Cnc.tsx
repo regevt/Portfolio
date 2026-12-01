@@ -21,15 +21,19 @@ export const Cnc: FC = () => {
             <h1 className="title">{s.title}</h1>
             <Specs items={Data.specs} />
             <div>
-                {s.paragraphs.map((text, i) => <p key={i}><RichText text={text} /></p>)}
+                {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
             <div className="imageGrid">
-                <img alt={s.partsAlt} src="/images/cnc/23467A62-1EE1-4CF5-8FA4-B4A8C4F6D2F9.JPG" />
-                <img alt={s.machineAlt} src="/images/cnc/5FCCF269-7B03-47B0-8C24-E937CDA9A274.JPG" />
-                <img alt={s.engravingAlt} src="/images/cnc/IMG_0939.JPG" />
+                <img alt={s.partsAlt} src="images/cnc/23467A62-1EE1-4CF5-8FA4-B4A8C4F6D2F9.JPG" />
+                <img alt={s.machineAlt} src="images/cnc/5FCCF269-7B03-47B0-8C24-E937CDA9A274.JPG" />
+                <img alt={s.engravingAlt} src="images/cnc/IMG_0939.JPG" />
             </div>
-            <video controls muted playsInline preload="metadata" src="/images/cnc/IMG_0938.MOV" />
-            <video controls muted playsInline preload="metadata" src="/images/cnc/IMG_0971.MOV" />
+            <video controls muted playsInline preload="metadata" src="images/cnc/IMG_0938.MOV" />
+            <video controls muted playsInline preload="metadata" src="images/cnc/IMG_0971.MOV" />
+            <h2>{s.title2}</h2>
+            <div>
+                {s.paragraphs2.map((text, i) => <RichText key={i} text={text} />)}
+            </div>
         </div>
     )
 }

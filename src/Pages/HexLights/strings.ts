@@ -1,3 +1,6 @@
+const AMAZON = "https://www.amazon.nl/-/en/dp/B07N2VBTKF"
+const Nanoleaf = "https://nanoleaf.me/en-eu/products/nanoleaf-shapes-starter-kits?variant=46040756879594"
+
 const en = {
     card: {
         title: "Hex light panels",
@@ -9,8 +12,11 @@ const en = {
     },
     title: "Hex light panels",
     paragraphs: [
-        "[Placeholder: what inspired the panels, and how many tiles there are.]",
-        "[Placeholder: how the tiles connect, and how you control the LEDs.]",
+        `For previews Hollowing we bought **[this led's](${AMAZON}) to put in the pumpkins for decoration, 
+        the lights ware **terrible**, the batteries lasts only one night and the water sill was lacking.\n
+        giving that it was obvious we will not use them again.`,
+        `I dismantled all of then, soldered all the negatives and positives together and added a barrel jack.\n
+        I designed the hexes to look like **[Nanoleaf Elements](${Nanoleaf})**, the front was printed with transparent PETG with 100% infill`,
     ],
     animationAlt: "The hex panels changing colour",
     litAlt: "The hex panels lit up",

@@ -51,6 +51,79 @@
         }
     }
 
+    p code {
+        padding: .1em .35em;
+        border-radius: 5px;
+        background-color: var(--surface);
+        font-family: var(--font-mono);
+        font-size: .88em;
+    }
+
+    .codeBlock {
+        position: relative;
+        box-sizing: border-box;
+        max-width: var(--column-width);
+        margin: 0 0 1.4em;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background-color: var(--surface);
+        color: var(--fg);
+
+        pre {
+            margin: 0;
+            padding: 16px 20px;
+            overflow-x: auto;
+            font-size: 14px;
+            line-height: 1.6;
+            tab-size: 4;
+        }
+
+        &.collapsed pre {
+            overflow-y: hidden;
+        }
+
+        /* Fade the last preview lines into the toggle, so it reads as cut off. */
+        &.collapsed::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            bottom: 41px;
+            left: 0;
+            height: 64px;
+            background: linear-gradient(to bottom, transparent, var(--surface));
+            pointer-events: none;
+        }
+
+        code {
+            font-family: var(--font-mono);
+        }
+    }
+
+    .codeToggle {
+        display: block;
+        width: 100%;
+        height: 41px;
+        padding: 0 20px;
+        border: 0;
+        border-top: 1px solid var(--line);
+        background: none;
+        color: var(--accent);
+        font-family: var(--font-mono);
+        font-size: 13px;
+        text-align: left;
+        cursor: pointer;
+
+        &:hover {
+            color: var(--hover);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: -4px;
+        }
+    }
+
     img {
         display: block;
         width: 100%;
@@ -103,5 +176,54 @@
             margin: 0;
             border-radius: 10px;
         }
+    }
+}
+
+/* Syntax colors for code blocks (highlight.js classes). The palette lives in App.css. */
+.codeBlock .hljs {
+    .hljs-keyword,
+    .hljs-literal,
+    .hljs-selector-tag {
+        color: var(--syntax-keyword);
+    }
+
+    .hljs-string,
+    .hljs-regexp,
+    .hljs-char.escape_ {
+        color: var(--syntax-string);
+    }
+
+    .hljs-number,
+    .hljs-symbol {
+        color: var(--syntax-number);
+    }
+
+    .hljs-comment,
+    .hljs-quote {
+        color: var(--syntax-comment);
+        font-style: italic;
+    }
+
+    .hljs-title,
+    .hljs-title.function_,
+    .hljs-title.class_,
+    .hljs-section {
+        color: var(--syntax-title);
+    }
+
+    .hljs-built_in,
+    .hljs-type,
+    .hljs-variable.language_ {
+        color: var(--syntax-builtin);
+    }
+
+    .hljs-meta,
+    .hljs-meta .hljs-keyword,
+    .hljs-attr {
+        color: var(--syntax-meta);
+    }
+
+    .hljs-meta .hljs-string {
+        color: var(--syntax-string);
     }
 }

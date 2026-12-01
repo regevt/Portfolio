@@ -21,11 +21,17 @@ export const Computer6502: FC = () => {
             <h1 className="title">{s.title}</h1>
             <Specs items={Data.specs} />
             <div>
-                {s.paragraphs.map((text, i) => <p key={i}><RichText text={text} /></p>)}
+                {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
-            <div className="imageGrid">
-                <img alt={s.firstBreadboardAlt} src="/images/6502/IMG_0047.jpg" />
-                <img alt={s.computerAlt} src="/images/6502/IMG_1164.jpg" />
+            <div style={{ marginTop: "30px" }}>
+                <img alt={s.computerAlt} src="images/6502/IMG_1164.jpg" />
+            </div>
+            <div>
+                {s.paragraphs2.map((text, i) => <RichText key={i} text={text} />)}
+            </div>
+            <div style={{ marginTop: "30px" }}>
+                <img alt={s.firstBreadboardAlt} src="images/6502/IMG_0047.jpg" />
+
             </div>
         </div>
     )

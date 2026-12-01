@@ -21,14 +21,14 @@ export const HexLights: FC = () => {
             <h1 className="title">{s.title}</h1>
             <Specs items={Data.specs} />
             <div>
-                {s.paragraphs.map((text, i) => <p key={i}><RichText text={text} /></p>)}
+                {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
-            <img alt={s.animationAlt} src="/images/nanoleaf/ezgif-2887d507bf8f04be.gif" />
+            <img alt={s.animationAlt} src="images/nanoleaf/ezgif-2887d507bf8f04be.gif" />
             <div className="imageGrid">
-                <img alt={s.litAlt} src="/images/nanoleaf/IMG_0034.jpg" />
-                <img alt={s.panelAlt} src="/images/nanoleaf/IMG_0048.jpg" />
-                <img alt={s.panelAlt} src="/images/nanoleaf/IMG_0049.jpg" />
-                <img alt={s.panelAlt} src="/images/nanoleaf/IMG_0050.jpg" />
+                <img alt={s.litAlt} src="images/nanoleaf/IMG_0034.jpg" />
+                <img alt={s.panelAlt} src="images/nanoleaf/IMG_0048.jpg" />
+                <img alt={s.panelAlt} src="images/nanoleaf/IMG_0049.jpg" />
+                <img alt={s.panelAlt} src="images/nanoleaf/IMG_0050.jpg" />
             </div>
         </div>
     )
