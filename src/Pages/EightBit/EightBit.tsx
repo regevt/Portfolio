@@ -23,10 +23,12 @@ export const EightBit: FC = () => {
             <div>
                 {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
-            <h2 className="title">{s.secondTitle}</h2>
-            <div>
-                {s.paragraphs2.map((text, i) => <RichText key={i} text={text} />)}
-            </div>
+            {s.sections.map(section => (
+                <section key={section.title}>
+                    <h2 className="title">{section.title}</h2>
+                    {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
+                </section>
+            ))}
             <div className="imageGrid">
                 <img alt={s.computerAlt} src="images/8bit/1.JPG" />
                 <img alt={s.moduleAlt} src="images/8bit/2.jpg" />

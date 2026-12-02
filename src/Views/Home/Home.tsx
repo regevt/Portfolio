@@ -3,7 +3,6 @@ import "./Home.css"
 import { Card } from "../../Components/Card/Card";
 import { Link, useLocation } from "react-router-dom";
 import { Pages } from "../../Pages"
-import { Footer } from "../../Components/Footer/Footer";
 import { useLocale } from "../../hooks/useLocale";
 import { ContactForm } from "../../Components/ContactForm/ContactForm";
 
@@ -81,6 +80,5 @@ export const Home: FC = () => {
                 <ContactForm />
             </div>
         </section>
-        <Footer />
     </main>
 }
