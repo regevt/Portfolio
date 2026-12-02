@@ -4,6 +4,8 @@ import { lang, Theme } from "../types/types";
 const THEME_KEY = "theme";
 const LANG_KEY = "lang";
 
+export const DUTCH_ENABLED: boolean = false;
+
 export interface PortfolioState {
     lang: lang;
     theme: Theme;
@@ -25,6 +27,7 @@ const readStoredTheme = (): Theme => {
 }
 
 const readStoredLang = (): lang => {
+    if (!DUTCH_ENABLED) return lang.EN;
     try {
         const stored = window.localStorage.getItem(LANG_KEY);
         if (stored === "nl") return lang.NL;
@@ -52,6 +55,7 @@ export const PortfolioProvider = ({ children }: PropsWithChildren) => {
     useEffect(() => {
         const code = portfolio.lang === lang.NL ? "nl" : "en";
         document.documentElement.lang = code;
+        if (!DUTCH_ENABLED) return;
         try {
             window.localStorage.setItem(LANG_KEY, code);
         } catch {

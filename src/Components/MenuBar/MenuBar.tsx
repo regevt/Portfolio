@@ -1,7 +1,7 @@
 import { FC, useContext, useEffect, useState } from "react";
 import "./MenuBar.css";
 import { Link, useLocation } from "react-router-dom";
-import { PortfolioContext } from "../../Context/Store";
+import { DUTCH_ENABLED, PortfolioContext } from "../../Context/Store";
 import { usePrefersDark } from "../../hooks/usePrefersDark";
 import { useLocale } from "../../hooks/useLocale";
 import { lang } from "../../types/types";
@@ -75,11 +75,11 @@ export const MenuBar: FC = () => {
             <nav className="links" aria-label={t("nav.main")}>
                 {links}
             </nav>
-            <button type="button" className="icon-button lang-button" onClick={toggleLang}
+            {DUTCH_ENABLED && <button type="button" className="icon-button lang-button" onClick={toggleLang}
                 aria-label={t("lang.switch")} title={t("lang.switch")}
                 lang={current === lang.NL ? "en" : "nl"}>
                 {current === lang.NL ? "EN" : "NL"}
-            </button>
+            </button>}
             <button type="button" className="icon-button" onClick={toggleTheme}
                 aria-label={isDark ? t("theme.toLight") : t("theme.toDark")}>
                 {isDark ? <SunIcon /> : <MoonIcon />}
