@@ -23,6 +23,12 @@ export const Deck: FC = () => {
          <div>
             {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
          </div>
+         {s.sections.map(section => (
+            <section key={section.title}>
+               <h2 className="title">{section.title}</h2>
+               {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
+            </section>
+         ))}
          <div className="imageGrid">
             <img alt="" src="images/deck/0.png" />
             <img alt="" src="images/deck/2.jpg" />

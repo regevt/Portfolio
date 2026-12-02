@@ -23,6 +23,12 @@ export const Platform: FC = () => {
             <div>
                 {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
+            {s.sections.map(section => (
+                <section key={section.title}>
+                    <h2 className="title">{section.title}</h2>
+                    {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
+                </section>
+            ))}
             <div style={{ marginTop: "30px" }}>
                 <img alt={s.alt} src="images/platform/platform.jpg" />
                 {/* <img alt="Star and Ivy" src="images/platform/dogs.jpeg" /> */}

@@ -6,16 +6,41 @@ const en = {
         title: "Hex light panels",
         description: "Hexagon wall lights, designed in CAD and printed to snap together.",
         specs: [
-            { label: "Lights", value: "Addressable LEDs" },
+            { label: "Lights", value: "Reused Halloween LEDs" },
             { label: "Tiles", value: "3D printed" },
         ],
     },
-    title: "Hex light panels",
+    title: "From Pumpkin Lights to Hexagon Wall Lights",
     paragraphs: [
-        `For previews Hollowing we bought **[this led's](${AMAZON})** to put in the pumpkins for decoration, the lights ware **terrible**, the batteries lasts only one night and the water sill was lacking.\n
-        giving that it was obvious we will not use them again.`,
-        `I dismantled all of then, soldered all the negatives and positives together and added a barrel jack.\n
-        I designed the hexes to look like **[Nanoleaf Elements](${Nanoleaf})**, the front was printed with transparent PETG with 100% infill`,
+        "Some projects start with a plan. This one started with a box of disappointing Halloween decorations.",
+    ],
+    sections: [
+        {
+            title: "A spooky letdown",
+            paragraphs: [
+                `For last Halloween, we bought [these LED lights](${AMAZON}) to put inside our pumpkins. On paper they were perfect. In practice, they were terrible. The batteries lasted only a single night, and the water sealing left a lot to be desired.`,
+                "After that, it was obvious we'd never use them for pumpkins again. But throwing them away felt like a waste, and a pile of small LEDs is exactly the kind of thing a maker can't resist.",
+            ],
+        },
+        {
+            title: "Inspired by Nanoleaf",
+            paragraphs: [
+                `Before picking up the soldering iron, I needed a plan for what the lights would become. I designed a set of hexagonal panels inspired by the [Nanoleaf Elements](${Nanoleaf}), the modular wall lights that have become a favourite in gaming setups and living rooms alike.`,
+                "I printed the fronts in transparent PETG with 100% infill. Solid infill lets the light pass through evenly, so each hex glows instead of showing off the printed pattern inside.",
+            ],
+        },
+        {
+            title: "Giving the LEDs a second life",
+            paragraphs: [
+                "With the design ready, I took every one of the lights apart. Then I soldered all the positives together and all the negatives together, and added a barrel jack. No more batteries dying after one night: now the whole set runs from a single power supply.",
+            ],
+        },
+        {
+            title: "Waste not, want not",
+            paragraphs: [
+                "What started as a failed Halloween purchase is now something we actually enjoy using. There's something especially satisfying about rescuing a product that was headed for the bin and turning it into something better than it ever was.",
+            ],
+        },
     ],
     animationAlt: "The hex panels changing colour",
     litAlt: "The hex panels lit up",
@@ -27,16 +52,41 @@ const nl: typeof en = {
         title: "Zeshoekige lichtpanelen",
         description: "Zeshoekige wandlampen, ontworpen in CAD en geprint om in elkaar te klikken.",
         specs: [
-            { label: "Licht", value: "Adresseerbare leds" },
+            { label: "Licht", value: "Hergebruikte Halloweenleds" },
             { label: "Tegels", value: "3D-geprint" },
         ],
     },
-    title: "Zeshoekige lichtpanelen",
+    title: "Van pompoenlampjes naar zeshoekige wandlampen",
     paragraphs: [
-        `Voor Halloween vorig jaar kochten we **[deze leds](${AMAZON})** om als decoratie in de pompoenen te stoppen, maar de lampjes waren **verschrikkelijk**: de batterijen gingen maar één nacht mee en ze waren niet goed waterdicht.\n
-        Het was dus duidelijk dat we ze niet meer zouden gebruiken.`,
-        `Ik heb ze allemaal uit elkaar gehaald, alle min- en pluspolen aan elkaar gesoldeerd en een DC-aansluiting (barrel jack) toegevoegd.\n
-        De zeshoeken ontwierp ik naar het voorbeeld van **[Nanoleaf Elements](${Nanoleaf})**. De voorkant is geprint in transparant PETG met 100% infill`,
+        "Sommige projecten beginnen met een plan. Dit project begon met een doos teleurstellende Halloweenversiering.",
+    ],
+    sections: [
+        {
+            title: "Een griezelige tegenvaller",
+            paragraphs: [
+                `Voor afgelopen Halloween kochten we [deze ledlampjes](${AMAZON}) om in onze pompoenen te zetten. Op papier waren ze perfect. In de praktijk waren ze verschrikkelijk. De batterijen gingen maar één nacht mee en de waterdichtheid liet veel te wensen over.`,
+                "Daarna was het duidelijk dat we ze nooit meer voor pompoenen zouden gebruiken. Maar weggooien voelde als verspilling, en een stapel kleine leds is precies het soort spul waar een maker geen weerstand aan kan bieden.",
+            ],
+        },
+        {
+            title: "Geïnspireerd door Nanoleaf",
+            paragraphs: [
+                `Voordat ik de soldeerbout pakte, had ik een plan nodig voor wat de lampjes zouden worden. Ik ontwierp een set zeshoekige panelen, geïnspireerd op de [Nanoleaf Elements](${Nanoleaf}), de modulaire wandlampen die zowel in gamesetups als in woonkamers favoriet zijn geworden.`,
+                "De voorkanten printte ik in transparant PETG met 100% infill. Door de massieve infill komt het licht er gelijkmatig doorheen, zodat elke zeshoek gloeit in plaats van dat je het geprinte patroon binnenin ziet.",
+            ],
+        },
+        {
+            title: "Een tweede leven voor de leds",
+            paragraphs: [
+                "Toen het ontwerp klaar was, haalde ik alle lampjes uit elkaar. Daarna soldeerde ik alle pluspolen aan elkaar en alle minpolen aan elkaar, en voegde ik een DC-aansluiting (barrel jack) toe. Geen batterijen meer die na één nacht leeg zijn: de hele set werkt nu op één voeding.",
+            ],
+        },
+        {
+            title: "Zonde om weg te gooien",
+            paragraphs: [
+                "Wat begon als een mislukte Halloweenaankoop is nu iets wat we echt met plezier gebruiken. Het geeft extra voldoening om een product te redden dat bijna in de prullenbak lag, en er iets beters van te maken dan het ooit was.",
+            ],
+        },
     ],
     animationAlt: "De zeshoekige panelen die van kleur veranderen",
     litAlt: "De zeshoekige panelen verlicht",
