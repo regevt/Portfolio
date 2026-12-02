@@ -7,43 +7,17 @@ const en = {
             { label: "Finish", value: "Paint, linseed oil" },
         ],
     },
-    title: "My First Woodworking Project: Two Planters",
+    title: "First real woodworking project",
     paragraphs: [
-        "Every woodworker has to start somewhere, and for my first real project I went with a classic: a planter with an overhanging lip. It turned out well enough that I built a second one, with a few things done differently.",
-    ],
-    firstTitle: "Planter one: a classic with a lip",
-    firstSections: [
-        {
-            title: "Reclaimed wood from the old shed",
-            paragraphs: [
-                "When we moved into the house, we knew the old shed would have to be replaced. I wasn't sure whether its wood would be good for anything, but I kept it anyway. Looking back, that was a good call, because it became the material for this planter.",
-            ],
-        },
-        {
-            title: "Planing, mitering and gluing",
-            paragraphs: [
-                "First I ran the boards through my brand-new electric hand planer to clean them up. Then I cut 45-degree joints on every side, glued the box together and added the rim.",
-            ],
-        },
-        {
-            title: "Sand first, you idiot",
-            paragraphs: [
-                "This is where I learned my first lesson. I went ahead without sanding, and only remembered I needed to sand before painting when it was already too late to do it the easy way. So it was elbow grease all the way.",
-            ],
-        },
-        {
-            title: "The finish",
-            paragraphs: [
-                "For paint, I used the dark grey that came with the new shed. All in all, I think it turned out quite well for a first woodworking project.",
-            ],
-        },
+        "As a first foray into woodworking, I decided to go for one of the classic projects: a planter with an overhanging lip.",
+        "When we moved into the house, we decided that the old shed would need to be replaced. I did not know whether the wood would be of any use, so I decided to keep it. Apparently it was.",
+        "After planing the wood with my brand-new electric hand planer, I cut 45-degree joints on all sides, glued it and added the rim.",
+        "**Sanding first, you idiot.** I forgot that I needed to sand it before painting, so elbow grease it was.",
+        "For the paint I used dark grey paint that came with the new shed. In the end, I think it turned out quite well for a first woodworking project.",
     ],
     firstAlt: "The first planter",
     secondTitle: "Let's try again, but different",
-    secondParagraphs: [
-        "For the second planter I wanted a cleaner look. It was also a good excuse to try out my new plunge router.",
-        "This time I skipped the paint and finished it with linseed oil instead. From what I understand, the oil should give the wood some protection against the wet soil inside.",
-    ],
+    second: "This time I went for clean look. I also wanted to try my new plunge router.\nFor the finish I used linseed oil this time. From what I understand, it should give the wood some protection from the wet soil.",
     secondAlt: "The second planter",
 };
 
@@ -56,43 +30,17 @@ const nl: typeof en = {
             { label: "Afwerking", value: "Verf, lijnolie" },
         ],
     },
-    title: "Mijn eerste houtbewerkingsproject: twee plantenbakken",
+    title: "Eerste echte houtbewerkingsproject",
     paragraphs: [
-        "Elke houtbewerker moet ergens beginnen, en voor mijn eerste echte project koos ik een klassieker: een plantenbak met een overstekende rand. Die lukte zo goed dat ik er nog een maakte, waarbij ik een paar dingen anders deed.",
-    ],
-    firstTitle: "Plantenbak één: een klassieker met een rand",
-    firstSections: [
-        {
-            title: "Hergebruikt hout van de oude schuur",
-            paragraphs: [
-                "Toen we in het huis trokken, wisten we dat de oude schuur vervangen moest worden. Ik wist niet zeker of het hout nog ergens goed voor was, maar ik bewaarde het toch. Achteraf gezien was dat een goede keuze, want van dat hout heb ik deze plantenbak gemaakt.",
-            ],
-        },
-        {
-            title: "Schaven, verstek zagen en lijmen",
-            paragraphs: [
-                "Eerst schaafde ik de planken schoon met mijn gloednieuwe elektrische handschaaf. Daarna zaagde ik alle zijden in verstek van 45 graden, lijmde ik de bak in elkaar en zette ik de rand erop.",
-            ],
-        },
-        {
-            title: "Eerst schuren, sukkel",
-            paragraphs: [
-                "Hier leerde ik mijn eerste les. Ik ging door zonder te schuren, en bedacht pas dat ik vóór het verven moest schuren toen het al te laat was om het op de makkelijke manier te doen. Het werd dus flink zwoegen met de hand.",
-            ],
-        },
-        {
-            title: "De afwerking",
-            paragraphs: [
-                "Als verf gebruikte ik het donkergrijs dat bij de nieuwe schuur zat. Al met al vind ik het best goed gelukt voor een eerste houtbewerkingsproject.",
-            ],
-        },
+        "Als eerste kennismaking met houtbewerking koos ik een klassiek project: een plantenbak met een overstekende rand.",
+        "Toen we in het huis trokken, besloten we dat de oude schuur vervangen moest worden. Ik wist niet of het hout nog bruikbaar zou zijn, maar ik bewaarde het toch. Blijkbaar wel.",
+        "Nadat ik het hout had geschaafd met mijn gloednieuwe elektrische handschaaf, zaagde ik alle zijden in verstek van 45 graden, lijmde ik ze aan elkaar en zette ik de rand erop.",
+        "**Eerst schuren, sukkel.** Ik was vergeten dat ik moest schuren voordat ik ging verven, dus het werd handwerk.",
+        "Voor de verf gebruikte ik donkergrijze verf die bij de nieuwe schuur zat. Uiteindelijk vind ik het best goed gelukt voor een eerste houtbewerkingsproject.",
     ],
     firstAlt: "De eerste plantenbak",
     secondTitle: "Nog een keer, maar anders",
-    secondParagraphs: [
-        "Voor de tweede plantenbak wilde ik een strakkere uitstraling. Het was ook een goed excuus om mijn nieuwe bovenfrees uit te proberen.",
-        "Deze keer sloeg ik de verf over en werkte ik de bak af met lijnolie. Voor zover ik weet beschermt de olie het hout een beetje tegen de natte aarde erin.",
-    ],
+    second: "Deze keer ben ik voor een strakke uitstraling gegaan. Ik wilde ook mijn nieuwe bovenfrees uitproberen.\nAls afwerking gebruikte ik deze keer lijnolie. Voor zover ik weet beschermt dat het hout een beetje tegen de natte aarde.",
     secondAlt: "De tweede plantenbak",
 };
 

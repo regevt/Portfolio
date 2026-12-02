@@ -23,12 +23,6 @@ export const Cnc: FC = () => {
             <div>
                 {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
-            {s.sections.map(section => (
-                <section key={section.title}>
-                    <h2 className="title">{section.title}</h2>
-                    {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
-                </section>
-            ))}
             <div className="imageGrid">
                 <img alt={s.partsAlt} src="images/cnc/23467A62-1EE1-4CF5-8FA4-B4A8C4F6D2F9.JPG" />
                 <img alt={s.machineAlt} src="images/cnc/5FCCF269-7B03-47B0-8C24-E937CDA9A274.JPG" />
@@ -36,12 +30,10 @@ export const Cnc: FC = () => {
             </div>
             <video controls muted playsInline preload="metadata" src="images/cnc/IMG_0938.MOV" />
             <video controls muted playsInline preload="metadata" src="images/cnc/IMG_0971.MOV" />
-            {s.upgradeSections.map(section => (
-                <section key={section.title}>
-                    <h2 className="title">{section.title}</h2>
-                    {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
-                </section>
-            ))}
+            <h2>{s.title2}</h2>
+            <div>
+                {s.paragraphs2.map((text, i) => <RichText key={i} text={text} />)}
+            </div>
             <img alt={s.upgradeAlt} src="images/cnc/IMG_0057.jpg" />
         </div>
     )

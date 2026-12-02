@@ -23,12 +23,6 @@ export const HexLights: FC = () => {
             <div>
                 {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
-            {s.sections.map(section => (
-                <section key={section.title}>
-                    <h2 className="title">{section.title}</h2>
-                    {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
-                </section>
-            ))}
             <img alt={s.animationAlt} src="images/nanoleaf/ezgif-2887d507bf8f04be.gif" />
             <div className="imageGrid">
                 <img alt={s.litAlt} src="images/nanoleaf/IMG_0034.jpg" />

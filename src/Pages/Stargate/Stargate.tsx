@@ -24,7 +24,6 @@ export const Stargate: FC = () => {
             <Specs items={Data.specs} />
             <RichText text={s.intro} />
             <img alt={s.finishedAlt} src="images/stargate/finished_gate.jpg" />
-            <h2 className="title">{s.printingTitle}</h2>
             <RichText text={s.printing} />
             <iframe
                 width={isMobile ? "380" : "560"}
@@ -35,11 +34,9 @@ export const Stargate: FC = () => {
                 referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
             ></iframe>
-            <h2 className="title">{s.dhdTitle}</h2>
             <RichText text={s.dhd} />
             <img alt={s.dhdAlt} src="images/stargate/dhd.jpg" />
-            <h2 className="title">{s.paintingTitle}</h2>
-            {s.painting.map((text, i) => <RichText key={i} text={text} />)}
+            <RichText text={s.painting} />
             <img alt={s.displayAlt} src="images/stargate/gate_in_display.jpg" />
         </div>
     )

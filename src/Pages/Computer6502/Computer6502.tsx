@@ -24,16 +24,13 @@ export const Computer6502: FC = () => {
                 {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
             <div style={{ marginTop: "30px" }}>
-                <img alt={s.firstBreadboardAlt} src="images/6502/IMG_1164.jpg" />
+                <img alt={s.computerAlt} src="images/6502/IMG_1164.jpg" />
             </div>
-            {s.sections.map(section => (
-                <section key={section.title}>
-                    <h2 className="title">{section.title}</h2>
-                    {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
-                </section>
-            ))}
+            <div>
+                {s.paragraphs2.map((text, i) => <RichText key={i} text={text} />)}
+            </div>
             <div style={{ marginTop: "30px" }}>
-                <img alt={s.computerAlt} src="images/6502/IMG_0047.jpg" />
+                <img alt={s.firstBreadboardAlt} src="images/6502/IMG_0047.jpg" />
 
             </div>
         </div>

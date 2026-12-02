@@ -7,37 +7,14 @@ const en = {
             { label: "Finish", value: "Linseed oil" },
         ],
     },
-    title: "A Raised Dining Table for Star and Ivy",
+    title: "Attention to details is everything",
     paragraphs: [
-        "I share my home with two [Italian greyhounds](https://en.wikipedia.org/wiki/Italian_Greyhound): Star, who is grey, and Ivy, who is black. They deserved a proper spot for their food and water, so I set out to build them a raised platform.",
-    ],
-    sections: [
-        {
-            title: "From pallet to panel",
-            paragraphs: [
-                "The wood had an unlikely origin: recycled pallets that arrived with a large, heavy delivery. I cut the boards to length and planed them until every piece was flat and the same thickness.",
-                "Next, I glued them up into one large panel. Later I cut that panel into the three planks I needed, taking care to keep the grain pattern lined up from one piece to the next.",
-            ],
-        },
-        {
-            title: "Back to high school maths",
-            paragraphs: [
-                "The design called for the legs to be glued on at a 110-degree angle. The last time I'd done any trigonometry was in high school, so instead of trusting my calculations, I made test cuts on offcuts until I'd dialled in the right setting on the mitre saw.",
-            ],
-        },
-        {
-            title: "Adding some backbone",
-            paragraphs: [
-                "Once the glue had set, the platform felt a little flimsy. I wasn't convinced it would hold up under the weight of food and water, let alone a dog or two leaning on it.",
-                "The fix was a pair of horizontal braces, one at the front and one at the back. Looking back, they should have been part of the design from the start, if only because the platform looks so much better with them.",
-            ],
-        },
-        {
-            title: "The finish",
-            paragraphs: [
-                "To finish it, I chose linseed oil, since it resists water and is safe around food: exactly what you want under two enthusiastic eaters.",
-            ],
-        },
+        "I have two [Italian greyhounds](https://en.wikipedia.org/wiki/Italian_Greyhound), Star (grey) and Ivy (black), and I wanted to make them a platform for their food and water.",
+        "For this project I used recycled pallet wood that came with a big and heavy order we made. I cut the wood to length and planed it until it was all flat and the same thickness. Then I glued them into one big board, which I later cut into the three planks while keeping the grain pattern aligned.",
+        "The project required gluing the legs at an angle of 110 degrees. I hadn't done trigonometry since high school, so I experimented on the offcuts to home in on the correct angle for the mitre saw.",
+        `after gluing the part it felt a bit flimsy and I worried that with the weight of the food and water plus maybe the dogs it will not hold.
+         I decided to add horizontal braces in the front and back, in retrospective it should have been in the original design if anything just because it looks much better`,
+        "For the finish I used linseed oil, because it's water-resistant and food-safe.",
     ],
     alt: "The dog bowl platform",
 };
@@ -51,37 +28,14 @@ const nl: typeof en = {
             { label: "Afwerking", value: "Lijnolie" },
         ],
     },
-    title: "Een verhoogde eettafel voor Star en Ivy",
+    title: "Aandacht voor detail is alles",
     paragraphs: [
-        "Ik deel mijn huis met twee [Italiaanse windhondjes](https://nl.wikipedia.org/wiki/Italiaans_windhondje): Star, die grijs is, en Ivy, die zwart is. Ze verdienden een goede plek voor hun eten en drinken, dus besloot ik een verhoogde standaard voor ze te bouwen.",
-    ],
-    sections: [
-        {
-            title: "Van pallet tot paneel",
-            paragraphs: [
-                "Het hout had een onverwachte herkomst: gerecyclede pallets die met een grote, zware levering waren meegekomen. Ik zaagde de planken op lengte en schaafde ze tot elk stuk vlak en even dik was.",
-                "Daarna lijmde ik ze tot één groot paneel. Dat paneel zaagde ik later in de drie planken die ik nodig had, waarbij ik de houtnerf zorgvuldig van het ene stuk in het andere liet doorlopen.",
-            ],
-        },
-        {
-            title: "Terug naar de wiskundeles",
-            paragraphs: [
-                "Volgens het ontwerp moesten de poten onder een hoek van 110 graden worden gelijmd. De laatste keer dat ik iets met goniometrie had gedaan, was op de middelbare school. Dus in plaats van op mijn berekeningen te vertrouwen, maakte ik proefsneden in restjes hout tot ik de juiste stand van de verstekzaag had gevonden.",
-            ],
-        },
-        {
-            title: "Wat extra stevigheid",
-            paragraphs: [
-                "Toen de lijm droog was, voelde de standaard een beetje wankel. Ik was er niet van overtuigd dat hij het gewicht van het eten en drinken zou houden, laat staan een hond of twee die ertegenaan leunt.",
-                "De oplossing was een stel horizontale verstevigingslatten, een aan de voorkant en een aan de achterkant. Achteraf gezien hadden die vanaf het begin in het ontwerp moeten zitten, al was het maar omdat de standaard er zoveel mooier door is geworden.",
-            ],
-        },
-        {
-            title: "De afwerking",
-            paragraphs: [
-                "Voor de afwerking koos ik lijnolie, omdat die water afstoot en voedselveilig is: precies wat je wilt onder twee enthousiaste eters.",
-            ],
-        },
+        "Ik heb twee [Italiaanse windhondjes](https://nl.wikipedia.org/wiki/Italiaans_windhondje), Star (grijs) en Ivy (zwart), en ik wilde een standaard voor hun eten en drinken maken.",
+        "Voor dit project gebruikte ik gerecycled pallethout dat bij een grote, zware bestelling van ons was meegekomen. Ik zaagde het hout op lengte en schaafde het tot alles vlak en even dik was. Daarna lijmde ik het tot één grote plaat, die ik later in de drie planken zaagde, waarbij ik de houtnerf mooi liet doorlopen.",
+        "De poten moesten onder een hoek van 110 graden worden gelijmd. Ik had sinds de middelbare school geen goniometrie meer gedaan, dus ik experimenteerde met restjes hout tot ik de juiste hoek voor de verstekzaag had gevonden.",
+        `Na het lijmen voelde het wat wiebelig aan, en ik was bang dat het het gewicht van het eten en drinken, en misschien ook de honden, niet zou houden.
+         Daarom voegde ik voor en achter horizontale verstevigingslatten toe. Achteraf gezien hadden die al in het oorspronkelijke ontwerp moeten zitten, al was het maar omdat het er veel beter uitziet`,
+        "Als afwerking gebruikte ik lijnolie, omdat die waterafstotend en voedselveilig is.",
     ],
     alt: "De voerstandaard voor de honden",
 };

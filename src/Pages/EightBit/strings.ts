@@ -9,25 +9,17 @@ const en = {
             { label: "Electronics", value: "74-series chips" },
         ],
     },
-    title: "The Breadboard CPU That Got Away",
+    title: "8-bit breadboard computer",
     paragraphs: [
-        `A few years ago I stumbled upon a [YouTube playlist by Ben Eater](${YOUTUBE}) about building a CPU on breadboards. I was hooked from the first video.`,
+        `A few years back I came a pone a **[YouTube playlist by Ben Eater](${YOUTUBE})** about creating a CPU on a breadboard, the projects looked fascinating to me\n
+        considering I spent most of my working days as a front end with typescript and before that C# it was interesting to learn how the cpu works 'from the inside' so to speak`,
+        `I went over the parts on the **[site](${BENSITE})** and decided to source them myself`,
+        "Ben is a very good teacher and I learned a lot during the making of the project",
     ],
-    sections: [
-        {
-            title: "A look under the hood",
-            paragraphs: [
-                "I've spent most of my working life as a front-end developer writing TypeScript, and before that C#. Those languages sit many layers above the hardware, so learning how a CPU works \"from the inside\", so to speak, was a real eye-opener.",
-                `I went through the parts list on [Ben's site](${BENSITE}) and decided to source all the components myself rather than buy a kit. Ben is an excellent teacher, and I learned a lot while working through the build.`,
-            ],
-        },
-        {
-            title: "Not every project succeeds",
-            paragraphs: [
-                "Sourcing the parts myself came at a price. I quickly discovered that not all 74xx chips are the same: different types of the same chip can behave differently.",
-                "In the end I ran into a problem with the counter that I just couldn't solve. After a lot of trying, I decided to call it quits on this one and move on to a new project: a 6502 computer.",
-            ],
-        },
+    secondTitle: "Not all projects succeeds",
+    paragraphs2: [
+        `Because I decided to source the parts myself I discoverd quickly that there are differences between different types of 74xx chips\n
+        I had an issue with the counter that I just did not managed to solve and in the end I decided to call it quit and move to a new project, a 6502 computer`,
     ],
     computerAlt: "The 8-bit computer on breadboards",
     moduleAlt: "Module of the 8-bit computer",
@@ -42,25 +34,17 @@ const nl: typeof en = {
             { label: "Elektronica", value: "74-serie chips" },
         ],
     },
-    title: "De breadboard-CPU die me ontglipte",
+    title: "8-bit breadboardcomputer",
     paragraphs: [
-        `Een paar jaar geleden stuitte ik op een [YouTube-playlist van Ben Eater](${YOUTUBE}) over het bouwen van een CPU op breadboards. Vanaf de eerste video was ik verkocht.`,
+        `Een paar jaar geleden kwam ik een **[YouTube-playlist van Ben Eater](${YOUTUBE})** tegen over het bouwen van een CPU op een breadboard, en de projecten fascineerden me\n
+        Omdat ik het grootste deel van mijn werkdagen als front-end developer met TypeScript werk, en daarvoor met C#, was het interessant om te leren hoe een CPU 'van binnenuit' werkt, bij wijze van spreken`,
+        `Ik ging de onderdelen op zijn **[site](${BENSITE})** langs en besloot ze zelf in te kopen`,
+        "Ben is een heel goede leraar en ik heb veel geleerd tijdens het bouwen van dit project",
     ],
-    sections: [
-        {
-            title: "Een kijkje onder de motorkap",
-            paragraphs: [
-                "Het grootste deel van mijn werkende leven ben ik front-end developer en schrijf ik TypeScript, en daarvoor C#. Die talen staan vele lagen boven de hardware, dus leren hoe een CPU \"van binnenuit\" werkt, om het zo te zeggen, was een echte eyeopener.",
-                `Ik nam de onderdelenlijst op [de site van Ben](${BENSITE}) door en besloot alle onderdelen zelf bij elkaar te zoeken in plaats van een kit te kopen. Ben is een uitstekende leraar, en ik heb tijdens het bouwen veel geleerd.`,
-            ],
-        },
-        {
-            title: "Niet elk project lukt",
-            paragraphs: [
-                "Dat ik de onderdelen zelf bij elkaar zocht, had een prijs. Ik ontdekte al snel dat niet alle 74xx-chips hetzelfde zijn: verschillende typen van dezelfde chip kunnen zich anders gedragen.",
-                "Uiteindelijk liep ik tegen een probleem met de teller aan dat ik maar niet opgelost kreeg. Na veel proberen besloot ik met dit project te stoppen en door te gaan met een nieuw project: een 6502-computer.",
-            ],
-        },
+    secondTitle: "Niet elk project lukt",
+    paragraphs2: [
+        `Omdat ik de onderdelen zelf inkocht, ontdekte ik al snel dat er verschillen zijn tussen de verschillende typen 74xx-chips\n
+        Ik had een probleem met de teller dat ik maar niet opgelost kreeg, en uiteindelijk besloot ik ermee te stoppen en door te gaan met een nieuw project: een 6502-computer`,
     ],
     computerAlt: "De 8-bitcomputer op breadboards",
     moduleAlt: "Module van de 8-bitcomputer",
