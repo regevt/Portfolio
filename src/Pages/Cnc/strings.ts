@@ -25,11 +25,13 @@ const en = {
     ],
     title2: "More power, and stiffness",
     paragraphs2: [
-        `After some time using the CNC I decided I want to see if I can push it further, for that it will need a few upgrades, I replaced the gentry with one I designed, the linear rods with linear rails and the motor with the same but faster and a name-brand (remember Genmitsu from the recommendations)`,
+        `After some time using the CNC I decided I want to see if I can push it further, for that it will need a few upgrades, I replaced the gentry with one I designed and 3D printed, the linear rods ware replaced with linear rails and the motor with the same type but faster and this time a name-brand one (remember Genmitsu from the recommendations), also I wanted a bit more work area so I used the aluminum extrusions from my old Ender S3 Pro and now the CNC is 30cm by 22cm`,
+        `I also did a few safety and tidiness fixes, I added end-stops to the X and Y axis so now it has hard limit on both sides, I also cable managed the cables with a drag-chain and sleeves and most important, I added an emergency button in the front to kill the machine in case of a catastrophic failure`
     ],
     partsAlt: "Parts of the CNC machine before assembly",
     machineAlt: "The CNC machine",
     engravingAlt: "A Stargate engraved in acrylic",
+    upgradeAlt: "The upgraded CNC"
 };
 
 const nl: typeof en = {
@@ -53,11 +55,13 @@ const nl: typeof en = {
     ],
     title2: "Meer vermogen en stijfheid",
     paragraphs2: [
-        `Nadat ik de CNC een tijdje had gebruikt, wilde ik kijken of ik er meer uit kon halen. Daarvoor waren een paar upgrades nodig: ik verving de gantry door een die ik zelf ontwierp, de geleidestangen door lineaire rails, en de motor door hetzelfde type, maar sneller en van een A-merk (weet je nog, Genmitsu uit de aanbevelingen)`,
+        `Nadat ik de CNC een tijdje had gebruikt, wilde ik kijken of ik er meer uit kon halen. Daarvoor waren een paar upgrades nodig: ik verving de gantry door een die ik zelf ontwierp en 3D-printte, de geleidestangen door lineaire rails, en de motor door hetzelfde type, maar sneller en deze keer van een A-merk (weet je nog, Genmitsu uit de aanbevelingen). Ik wilde ook wat meer werkruimte, dus ik gebruikte de aluminium profielen van mijn oude Ender S3 Pro, en nu is de CNC 30 cm bij 22 cm`,
+        `Ik heb ook wat aan de veiligheid en de netheid gedaan. Ik heb eindschakelaars op de X- en Y-as gezet, zodat hij nu aan beide kanten een harde limiet heeft. De kabels heb ik netjes weggewerkt met een kabelrups en kabelkousen. En het belangrijkste: ik heb aan de voorkant een noodstopknop toegevoegd om de machine uit te schakelen als er iets ernstig misgaat`,
     ],
     partsAlt: "Onderdelen van de CNC-machine voor de montage",
     machineAlt: "De CNC-machine",
     engravingAlt: "Een Stargate gegraveerd in acryl",
+    upgradeAlt: "De geüpgradede CNC-machine"
 };
 
 export const strings = { en, nl };

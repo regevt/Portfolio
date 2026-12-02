@@ -34,6 +34,7 @@ export const Cnc: FC = () => {
             <div>
                 {s.paragraphs2.map((text, i) => <RichText key={i} text={text} />)}
             </div>
+            <img alt={s.upgradeAlt} src="images/cnc/IMG_0057.jpg" />
         </div>
     )
 }
