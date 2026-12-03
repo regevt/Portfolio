@@ -7,7 +7,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-    { id: 7, projectName: "cnc", image: "IMG_0057.jpg", tags: ["CNC", "Electronics", "3D printing"] },
+    { id: 7, slug: "cnc", projectName: "cnc", image: "IMG_0057.jpg", tags: ["CNC", "Electronics", "3D printing"] },
     strings.en.card,
     strings.nl.card
 );
@@ -34,24 +34,24 @@ export const Cnc: FC = () => {
             </section>
 
             <div className="imageGrid">
-                <img alt={s.partsAlt} src="images/cnc/23467A62-1EE1-4CF5-8FA4-B4A8C4F6D2F9.JPG" />
-                <img alt={s.machineAlt} src="images/cnc/5FCCF269-7B03-47B0-8C24-E937CDA9A274.JPG" />
+                <img alt={s.partsAlt} src="/images/cnc/23467A62-1EE1-4CF5-8FA4-B4A8C4F6D2F9.JPG" />
+                <img alt={s.machineAlt} src="/images/cnc/5FCCF269-7B03-47B0-8C24-E937CDA9A274.JPG" />
             </div>
             <section key={s.sections[2].title}>
                 <h2 className="title">{s.sections[2].title}</h2>
                 {s.sections[2].paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </section>
 
-            <video controls muted playsInline preload="metadata" src="images/cnc/IMG_0938.MOV" />
-            <img alt={s.engravingAlt} src="images/cnc/IMG_0939.JPG" />
-            <video controls muted playsInline preload="metadata" src="images/cnc/IMG_0971.MOV" />
+            <video controls muted playsInline preload="metadata" src="/images/cnc/IMG_0938.MOV" />
+            <img alt={s.engravingAlt} src="/images/cnc/IMG_0939.JPG" />
+            <video controls muted playsInline preload="metadata" src="/images/cnc/IMG_0971.MOV" />
             {s.upgradeSections.map(section => (
                 <section key={section.title}>
                     <h2 className="title">{section.title}</h2>
                     {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
                 </section>
             ))}
-            <img alt={s.upgradeAlt} src="images/cnc/IMG_0057.jpg" />
+            <img alt={s.upgradeAlt} src="/images/cnc/IMG_0057.jpg" />
         </div>
     )
 }

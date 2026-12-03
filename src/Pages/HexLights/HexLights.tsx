@@ -7,7 +7,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-    { id: 9, projectName: "nanoleaf", image: "IMG_0034.jpg", tags: ["Electronics", "3D printing"] },
+    { id: 9, slug: "hex-lights", projectName: "nanoleaf", image: "IMG_0034.jpg", tags: ["Electronics", "3D printing"] },
     strings.en.card,
     strings.nl.card
 );
@@ -29,12 +29,12 @@ export const HexLights: FC = () => {
                     {section.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
                 </section>
             ))}
-            <img alt={s.animationAlt} src="images/nanoleaf/ezgif-2887d507bf8f04be.gif" />
+            <img alt={s.animationAlt} src="/images/nanoleaf/ezgif-2887d507bf8f04be.gif" />
             <div className="imageGrid">
-                <img alt={s.litAlt} src="images/nanoleaf/IMG_0034.jpg" />
-                <img alt={s.panelAlt} src="images/nanoleaf/IMG_0048.jpg" />
-                <img alt={s.panelAlt} src="images/nanoleaf/IMG_0049.jpg" />
-                <img alt={s.panelAlt} src="images/nanoleaf/IMG_0050.jpg" />
+                <img alt={s.litAlt} src="/images/nanoleaf/IMG_0034.jpg" />
+                <img alt={s.panelAlt} src="/images/nanoleaf/IMG_0048.jpg" />
+                <img alt={s.panelAlt} src="/images/nanoleaf/IMG_0049.jpg" />
+                <img alt={s.panelAlt} src="/images/nanoleaf/IMG_0050.jpg" />
             </div>
         </div>
     )

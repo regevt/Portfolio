@@ -7,7 +7,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-    { id: 4, projectName: "platform", image: "platform.jpg", tags: ["Woodworking"] },
+    { id: 4, slug: "dog-bowl-platform", projectName: "platform", image: "platform.jpg", tags: ["Woodworking"] },
     strings.en.card,
     strings.nl.card
 );
@@ -30,8 +30,8 @@ export const Platform: FC = () => {
                 </section>
             ))}
             <div style={{ marginTop: "30px" }}>
-                <img alt={s.alt} src="images/platform/platform.jpg" />
-                {/* <img alt="Star and Ivy" src="images/platform/dogs.jpeg" /> */}
+                <img alt={s.alt} src="/images/platform/platform.jpg" />
+                {/* <img alt="Star and Ivy" src="/images/platform/dogs.jpeg" /> */}
             </div>
         </div>
     )

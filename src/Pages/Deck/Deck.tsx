@@ -7,7 +7,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-   { id: 1, projectName: "deck", image: "0.png", tags: ["Woodworking"] },
+   { id: 1, slug: "deck", projectName: "deck", image: "0.jpg", tags: ["Woodworking"] },
    strings.en.card,
    strings.nl.card
 );
@@ -30,10 +30,10 @@ export const Deck: FC = () => {
             </section>
          ))}
          <div className="imageGrid">
-            <img alt="" src="images/deck/0.png" />
-            <img alt="" src="images/deck/2.jpg" />
-            <img alt="" src="images/deck/frame.jpg" />
-            <img alt="" src="images/deck/struts.jpg" />
+            <img alt="" src="/images/deck/0.jpg" />
+            <img alt="" src="/images/deck/2.jpg" />
+            <img alt="" src="/images/deck/frame.jpg" />
+            <img alt="" src="/images/deck/struts.jpg" />
          </div>
       </div>
    )

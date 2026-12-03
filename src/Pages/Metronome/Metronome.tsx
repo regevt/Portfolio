@@ -7,7 +7,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-    { id: 8, projectName: "metronome", image: "IMG_0044_still.jpeg", tags: ["Electronics", "3D printing"] },
+    { id: 8, slug: "metronome", projectName: "metronome", image: "IMG_0044_still.jpeg", tags: ["Electronics", "3D printing"] },
     strings.en.card,
     strings.nl.card
 );
@@ -23,11 +23,11 @@ export const Metronome: FC = () => {
             <div>
                 {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
-            <img alt={s.animationAlt} src="images/metronome/ezgif-4ea9fd2f5c2305e8.gif" />
+            <img alt={s.animationAlt} src="/images/metronome/ezgif-4ea9fd2f5c2305e8.gif" />
             <div className="imageGrid">
-                <img alt={s.finishedAlt} src="images/metronome/IMG_0044_still.jpeg" />
-                <img alt={s.caseFrontAlt} src="images/metronome/IMG_0051.jpg" />
-                <img alt={s.caseBackAlt} src="images/metronome/IMG_0052.jpg" />
+                <img alt={s.finishedAlt} src="/images/metronome/IMG_0044_still.jpeg" />
+                <img alt={s.caseFrontAlt} src="/images/metronome/IMG_0051.jpg" />
+                <img alt={s.caseBackAlt} src="/images/metronome/IMG_0052.jpg" />
             </div>
         </div>
     )

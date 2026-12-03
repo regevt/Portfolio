@@ -7,7 +7,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-    { id: 6, projectName: "8bit", image: "1.JPG", tags: ["Electronics"] },
+    { id: 6, slug: "8-bit-computer", projectName: "8bit", image: "1.JPG", tags: ["Electronics"] },
     strings.en.card,
     strings.nl.card
 );
@@ -30,11 +30,11 @@ export const EightBit: FC = () => {
                 </section>
             ))}
             <div className="imageGrid">
-                <img alt={s.computerAlt} src="images/8bit/1.JPG" />
-                <img alt={s.moduleAlt} src="images/8bit/2.jpg" />
-                <img alt={s.moduleAlt} src="images/8bit/3.jpeg" />
-                <img alt={s.moduleAlt} src="images/8bit/4.jpg" />
-                <img alt={s.moduleAlt} src="images/8bit/5.jpg" />
+                <img alt={s.computerAlt} src="/images/8bit/1.JPG" />
+                <img alt={s.moduleAlt} src="/images/8bit/2.jpg" />
+                <img alt={s.moduleAlt} src="/images/8bit/3.jpeg" />
+                <img alt={s.moduleAlt} src="/images/8bit/4.jpg" />
+                <img alt={s.moduleAlt} src="/images/8bit/5.jpg" />
             </div>
         </div>
     )

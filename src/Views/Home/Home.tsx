@@ -24,7 +24,7 @@ export const Home: FC = () => {
     const cards = useMemo(() => {
         return Pages
             .filter(proj => selectedTag === ALL || proj.data.tags.includes(selectedTag))
-            .map(proj => <Link to={`project/${proj.data.id}`} key={proj.data.projectName}><Card project={proj.data} /></Link>)
+            .map(proj => <Link to={`project/${proj.data.slug}`} key={proj.data.projectName}><Card project={proj.data} /></Link>)
     }, [selectedTag])
 
     useEffect(() => {

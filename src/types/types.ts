@@ -7,6 +7,7 @@ export interface Spec {
 
 export interface Project {
     id: number;
+    slug: string;
     titleEN: string;
     titleNL: string;
     descriptionEN: string;

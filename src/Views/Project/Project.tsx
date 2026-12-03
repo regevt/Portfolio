@@ -2,13 +2,14 @@ import {
     FC, PropsWithChildren, MouseEvent as ReactMouseEvent, TransitionEvent, useCallback,
     useEffect, useLayoutEffect, useMemo, useRef, useState
 } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import "./Project.css";
 import { Pages } from "../../Pages";
 import { Footer } from "../../Components/Footer/Footer";
 import { Project as ProjectData } from "../../types/types";
 import { collapsedGeometry } from "../../Utils/lightbox.utils";
 import { useLocale } from "../../hooks/useLocale";
+import { thumbnailUrl } from "../../Utils/images.utils";
 
 const ANIMATION_MS = 400;
 const VIEWPORT_FILL = 0.9;
@@ -72,8 +73,10 @@ export const Project: FC<ProjectProps> = ({ children }) => {
     }, []);
 
     const index = useMemo(() => {
-        return Pages.findIndex(p => p.data.id === Number(params.id));
+        return Pages.findIndex(p => p.data.slug === params.slug);
     }, [params]);
+
+    const oldLinkTarget = Pages.find(p => String(p.data.id) === params.slug)?.data;
 
     const Page = Pages[index]?.Page;
     const data = Pages[index]?.data;
@@ -82,10 +85,7 @@ export const Project: FC<ProjectProps> = ({ children }) => {
 
     useEffect(() => {
         window.scrollTo(0, 0);
-    }, [params.id]);
-
-    const thumbnail = (project: ProjectData) =>
-        `${process.env.PUBLIC_URL || ''}/images/${project.projectName}/${project.image}`;
+    }, [params.slug]);
 
     const getCollapsedStyle = useCallback(() => {
         const source = sourceRef.current;
@@ -234,6 +234,8 @@ export const Project: FC<ProjectProps> = ({ children }) => {
         if (sourceRef.current) sourceRef.current.style.visibility = "";
     }, []);
 
+    if (oldLinkTarget) return <Navigate to={`/project/${oldLinkTarget.slug}`} replace />;
+
     return (
         <main className="project">
             <div className="wrap project-head">
@@ -246,19 +248,19 @@ export const Project: FC<ProjectProps> = ({ children }) => {
             </div>
 
             {(previous || next) && <nav className="wrap more-projects" aria-label={t("project.more")}>
-                {previous ? <Link className="neighbour" to={`/project/${previous.id}`}>
-                    <img src={thumbnail(previous)} alt="" />
+                {previous ? <Link className="neighbour" to={`/project/${previous.slug}`}>
+                    <img src={thumbnailUrl(previous)} alt="" />
                     <span>
                         <span className="direction">{t("project.previous")}</span>
                         <span className="name">{titleOf(previous)}</span>
                     </span>
                 </Link> : <span />}
-                {next && <Link className="neighbour next" to={`/project/${next.id}`}>
+                {next && <Link className="neighbour next" to={`/project/${next.slug}`}>
                     <span>
                         <span className="direction">{t("project.next")}</span>
                         <span className="name">{titleOf(next)}</span>
                     </span>
-                    <img src={thumbnail(next)} alt="" />
+                    <img src={thumbnailUrl(next)} alt="" />
                 </Link>}
             </nav>}
 

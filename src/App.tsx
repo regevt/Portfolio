@@ -1,4 +1,4 @@
-import { HashRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import './App.css';
 import { MenuBar } from './Components/MenuBar/MenuBar';
 import { Home } from './Views/Home/Home';
@@ -10,13 +10,13 @@ function App() {
   return (
     <div className="App">
       <PortfolioProvider>
-        <HashRouter>
+        <BrowserRouter>
           <MenuBar />
           <Routes>
             <Route path='/' Component={Home} />
-            <Route path='project/:id' Component={Project} />
+            <Route path='project/:slug' Component={Project} />
           </Routes>
-        </HashRouter>
+        </BrowserRouter>
       </PortfolioProvider>
     </div>
   );

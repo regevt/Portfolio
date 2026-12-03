@@ -2,6 +2,7 @@ import { FC } from "react";
 import "./Card.css"
 import { Project } from "../../types/types";
 import { useLocale } from "../../hooks/useLocale";
+import { thumbnailUrl } from "../../Utils/images.utils";
 
 
 export interface CardProps {
@@ -16,7 +17,7 @@ export const Card: FC<CardProps> = ({ project }) => {
 
     return <div className="card">
         <div className="card-media">
-            <img src={`${process.env.PUBLIC_URL || ''}/images/${project.projectName}/${project.image}`} alt={title} />
+            <img src={thumbnailUrl(project)} alt={title} />
         </div>
         <div className="card-title-row">
             <h2 className="card-title">{title}</h2>

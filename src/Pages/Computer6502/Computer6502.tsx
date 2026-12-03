@@ -7,7 +7,7 @@ import { projectData } from "../projectData"
 import { strings } from "./strings"
 
 export const Data = projectData(
-    { id: 5, projectName: "6502", image: "IMG_1164.jpg", tags: ["Electronics"] },
+    { id: 5, slug: "6502-computer", projectName: "6502", image: "IMG_1164.jpg", tags: ["Electronics"] },
     strings.en.card,
     strings.nl.card
 );
@@ -24,7 +24,7 @@ export const Computer6502: FC = () => {
                 {s.paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </div>
             <div style={{ marginTop: "30px" }}>
-                <img alt={s.firstBreadboardAlt} src="images/6502/IMG_1164.jpg" />
+                <img alt={s.firstBreadboardAlt} src="/images/6502/IMG_1164.jpg" />
             </div>
             {s.sections.map(section => (
                 <section key={section.title}>
@@ -33,7 +33,7 @@ export const Computer6502: FC = () => {
                 </section>
             ))}
             <div style={{ marginTop: "30px" }}>
-                <img alt={s.computerAlt} src="images/6502/IMG_0047.jpg" />
+                <img alt={s.computerAlt} src="/images/6502/IMG_0047.jpg" />
 
             </div>
         </div>
