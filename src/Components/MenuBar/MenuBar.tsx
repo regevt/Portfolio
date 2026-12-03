@@ -4,6 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import { DUTCH_ENABLED, PortfolioContext } from "../../Context/Store";
 import { usePrefersDark } from "../../hooks/usePrefersDark";
 import { useLocale } from "../../hooks/useLocale";
+import { usePageViews } from "../../hooks/usePageViews";
 import { lang } from "../../types/types";
 
 const SunIcon: FC = () => (
@@ -29,6 +30,7 @@ export const MenuBar: FC = () => {
     const { state, dispatch } = useContext(PortfolioContext);
     const prefersDark = usePrefersDark();
     const location = useLocation();
+    usePageViews();
     const [menuOpen, setMenuOpen] = useState(false);
     const { t, lang: current } = useLocale();
 

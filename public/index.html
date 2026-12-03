@@ -40,6 +40,12 @@
       if (theme === "light" || theme === "dark") document.documentElement.setAttribute("data-theme", theme);
     } catch (e) { }
   </script>
+  <script>
+    window.goatcounter = {
+      path: function () { return location.hash.slice(1) || "/"; }
+    };
+  </script>
+  <script data-goatcounter="https://regevmakes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 
 <body>
