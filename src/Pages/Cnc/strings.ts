@@ -15,14 +15,14 @@ const en = {
     },
     title: "Getting Started With CNC: My Upgraded 3018",
     paragraphs: [
-        `One of the things I do in my pass time is watching makers channels on YouTube. For metalworking that's channels like [Artisan Makes](${ArtisanMakes}), [Alec Steele](${AlecSteele}) and [MH Anything](${MHAnything}). For woodworking it's [Stumpy Nubs](${StumpyNubs}) and [Scott Walsh](${ScottWalsh}), plus many more makers and DIYers. After watching so many of their videos, I reached the point where I wanted a CNC of my own to get my feet wet in the world of subtractive manufacturing.`,
+        `One of the things I do in my spare time is watching makers channels on YouTube. For metalworking that's channels like [Artisan Makes](${ArtisanMakes}), [Alec Steele](${AlecSteele}) and [MH Anything](${MHAnything}). For woodworking it's [Stumpy Nubs](${StumpyNubs}) and [Scott Walsh](${ScottWalsh}), plus many more makers and DIYers. After watching so many of their videos, I reached the point where I wanted a CNC of my own to get my feet wet in the world of subtractive manufacturing.`,
     ],
     sections: [
         {
             title: "Choosing a machine",
             paragraphs: [
                 "CNC machines are loud, messy and expensive. Since I didn't know whether I'd keep using it, I needed something small and cheap.",
-                "Back when I was shopping, YouTube was full of reviews of the Genmitsu 3018-PROVer, a beginner-level desktop CNC. It got good reviews, but it also cost quit a bit more than it's clones, sometimes a lot more. In the end I went with the VEVOR 3018 Pro.",
+                "Back when I was shopping, YouTube was full of reviews of the Genmitsu 3018-PROVer, a beginner-level desktop CNC. It got good reviews, but it also cost quite a bit more than its clones, sometimes a lot more. In the end I went with the VEVOR 3018 Pro.",
             ],
         },
         {
@@ -34,7 +34,7 @@ const en = {
                     "- A frame made of aluminium extrusions and Delrin plastic",
                     "- Linear rods for the bed (10 mm) and the gantry (8 mm)",
                     "- Three NEMA17 stepper motors",
-                    "- Lead screws for the the axis",
+                    "- Lead screws for the axes",
                     "- Custom 24v main board with GRBL 1.1",
                 ].join("\n"),
             ],

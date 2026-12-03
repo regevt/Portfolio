@@ -15,10 +15,10 @@ const en = {
     },
     title: "Metronome",
     paragraphs: [
-        "I had started learning to play the piano and was in need of a metronome to practice rhythm",
-        `I found a **[project](${PROJECTHUB})** online that I liked, though the shell design was not to my taste. Also, I would prefer my metronome to be battery powered so that it would be portable`,
+        "I had started learning to play the piano and was in need of a metronome to practice rhythm.",
+        `I found a **[project](${PROJECTHUB})** online that I liked, though the shell design was not to my taste. Also, I would prefer my metronome to be battery powered so that it would be portable.`,
         `This led me to what is quickly becoming my favorite 3D cad software: **[Part3D](${PART3D})**. With this software I designed a new shell.`,
-        `The brain of the metronome is a RaspberryPI Pico. For power management I used TP4056 module paired with 18650 battery, and for the beep I used a simple piezoelectric speaker connected directly to the anode of two outmost led's via a resistor to soften the beep.
+        `The brain of the metronome is a Raspberry Pi Pico. For power management I used TP4056 module paired with 18650 battery, and for the beep I used a simple piezoelectric speaker connected directly to the anode of the two outermost LEDs via a resistor to soften the beep.
          The display is SSD1306 OLED display with resolution of 128x32 pixels. For speed control I used a potentiometer.`,
         { code, language: "cpp" },
     ] as Paragraph[],
@@ -40,8 +40,8 @@ const nl: typeof en = {
     },
     title: "Metronoom",
     paragraphs: [
-        "Ik was piano gaan leren spelen en had een metronoom nodig om mijn ritme te oefenen",
-        `Ik vond online een **[project](${PROJECTHUB})** dat me aansprak, al was het ontwerp van de behuizing niet mijn smaak. Ook had ik liever een metronoom op batterijen, zodat ik hem kan meenemen`,
+        "Ik was piano gaan leren spelen en had een metronoom nodig om mijn ritme te oefenen.",
+        `Ik vond online een **[project](${PROJECTHUB})** dat me aansprak, al was het ontwerp van de behuizing niet mijn smaak. Ook had ik liever een metronoom op batterijen, zodat ik hem kan meenemen.`,
         `Zo kwam ik uit bij wat al snel mijn favoriete 3D-CAD-programma aan het worden is: **[Part3D](${PART3D})**. Daarmee ontwierp ik een nieuwe behuizing.`,
         `Het brein van de metronoom is een Raspberry Pi Pico. Voor de voeding gebruikte ik een TP4056-module met een 18650-batterij, en voor de piep een eenvoudige piëzoluidspreker die direct op de anode van de twee buitenste leds is aangesloten, via een weerstand om de piep zachter te maken.
          Het scherm is een SSD1306-oledscherm met een resolutie van 128x32 pixels. Om de snelheid te regelen gebruikte ik een potentiometer.`,

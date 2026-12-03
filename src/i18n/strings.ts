@@ -16,7 +16,7 @@ const en = {
     "home.lede": "Projects in wood, 3D prints and electronics, each with the build, the materials, and the lessons it taught me.",
     "home.filter": "Filter projects",
     "home.about": "About me",
-    "home.about1": "My name is Regev Tal-Snijder. I am a software developer, hobbyist woodworker and all-around tinkerer. When I moved into my quaint old Dutch house, I quickly took care of the old rotten balcony deck. After that I just kept going. With my tool shed and 3D printer I managed to create anything from dog bowl stands to bread board computers. On this page I log everything that went well and… less good.",
+    "home.about1": "My name is Regev Tal-Snijder. I am a software developer, hobbyist woodworker and all-around tinkerer. When I moved into my quaint old Dutch house, I quickly took care of the old rotten balcony deck. After that I just kept going. With my tool shed and 3D printer I managed to create anything from dog bowl stands to breadboard computers. On this page I log everything that went well and… less good.",
     "home.about2": "Most of these are first attempts. Each page says what went wrong as well as what worked.",
     "home.elsewhere": "Elsewhere",
 

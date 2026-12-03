@@ -25,14 +25,14 @@ const en = {
         {
             title: "Inspired by Nanoleaf",
             paragraphs: [
-                `Before picking up the soldering iron, I needed a plan for what the lights would become. Because of their default random color mode I designed a set of hexagonal panels inspired by the [Nanoleaf Elements](${Nanoleaf}), the modular wall lights that have become ubiquitous on Youtube channels background.`,
+                `Before picking up the soldering iron, I needed a plan for what the lights would become. Because of their default random color mode I designed a set of hexagonal panels inspired by the [Nanoleaf Elements](${Nanoleaf}), the modular wall lights that have become ubiquitous in the background of YouTube channels.`,
                 "I printed the fronts in transparent PETG with 100% infill. Solid infill lets the light pass through evenly, so each hex glows instead of showing off the printed pattern inside.",
             ],
         },
         {
             title: "Giving the LEDs a second life",
             paragraphs: [
-                "With the design ready, I took every one of the lights apart, soldered all the positives together and all the negatives together, and added a barrel jack. Now all the LEDs running from a single 6v power supply.",
+                "With the design ready, I took every one of the lights apart, soldered all the positives together and all the negatives together, and added a barrel jack. Now all the LEDs run from a single 6v power supply.",
             ],
         },
     ],

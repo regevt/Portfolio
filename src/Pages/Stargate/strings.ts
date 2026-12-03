@@ -20,7 +20,7 @@ const en = {
     printing: `Printing the gate took several days, and by the end I had a pile of dozens of parts. Thanks to Kristian's [assembly video](${ASSEMBLY}), putting it all together was a breeze, and before long I had a working gate.`,
     videoTitle: "YouTube video player",
     dhdTitle: "The DHD",
-    dhd: "The gate comes with its own DHD (dial home device). I ordered the DHDs PCB fully assembled from PCBWay, since I don't have the skills or the equipment to solder SMD parts myself.",
+    dhd: "The gate comes with its own DHD (dial home device). I ordered the DHD's PCB fully assembled from PCBWay, since I don't have the skills or the equipment to solder SMD parts myself.",
     dhdAlt: "The dial home device",
     paintingTitle: "Paint and finishing touches",
     painting: [

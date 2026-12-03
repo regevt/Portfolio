@@ -34,7 +34,7 @@ const en = {
         {
             title: "The finish",
             paragraphs: [
-                "I used plastic liner to cover the inside and make the planter water-tite so the wood wont rot. For paint, I used the dark grey that came with the new shed, if it's good for the outdoor, it's good for a planter was my line of thinking. All in all, I think it turned out quite well for a first woodworking project.",
+                "I used plastic liner to cover the inside and make the planter watertight so the wood won't rot. For paint, I used the dark grey that came with the new shed, if it's good for the outdoor, it's good for a planter was my line of thinking. All in all, I think it turned out quite well for a first woodworking project.",
             ],
         },
     ],

@@ -15,8 +15,8 @@ const en = {
         {
             title: "From pallet to panel",
             paragraphs: [
-                "The wood had an unlikely origin: recycled pallets that arrived with a large, heavy delivery. I cut the boards to length and planed them until all pieces ware flat and at the same thickness.",
-                "Next, I glued them up into one large 90cm ish panel. Later I cut that panel into the three planks I needed, taking care to keep the grain pattern lined up from one piece to the next.",
+                "The wood had an unlikely origin: recycled pallets that arrived with a large, heavy delivery. I cut the boards to length and planed them until all pieces were flat and at the same thickness.",
+                "Next, I glued them up into one large panel of roughly 90 cm. Later I cut that panel into the three planks I needed, taking care to keep the grain pattern lined up from one piece to the next.",
             ],
         },
         {
@@ -35,7 +35,7 @@ const en = {
         {
             title: "The finish",
             paragraphs: [
-                "For the finish I used several coats of linseed oil, since it resists water and is safe around food",
+                "For the finish I used several coats of linseed oil, since it resists water and is safe around food.",
             ],
         },
     ],
@@ -79,7 +79,7 @@ const nl: typeof en = {
         {
             title: "De afwerking",
             paragraphs: [
-                "Voor de afwerking gebruikte ik meerdere lagen lijnolie, omdat die water afstoot en voedselveilig is",
+                "Voor de afwerking gebruikte ik meerdere lagen lijnolie, omdat die water afstoot en voedselveilig is.",
             ],
         },
     ],

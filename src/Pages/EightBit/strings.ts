@@ -24,7 +24,7 @@ const en = {
         {
             title: "Not every project succeeds",
             paragraphs: [
-                "Sourcing the parts myself was cheeper but came at a price. I quickly discovered that not all 74xx chips are the same: different types of the same chip can behave differently.",
+                "Sourcing the parts myself was cheaper but came at a price. I quickly discovered that not all 74xx chips are the same: different types of the same chip can behave differently.",
                 "In the end I ran into a problem with the counter that I just couldn't solve. After a lot of trying, I decided to call it quits and move on to a new project: a 6502 computer.",
             ],
         },
