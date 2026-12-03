@@ -26,29 +26,6 @@ npm run build    # build the site into build/
 npm run deploy   # build and publish to GitHub Pages
 ```
 
-## Project structure
-
-```
-public/
-  CNAME                  the site's domain
-  images/<project>/      photos and videos for each project
-  images/thumbs/         small photos for the cards, made by npm run images
-scripts/
-  prepareImages.js       shrinks photos, removes metadata, makes thumbnails
-  createPages.js         makes an HTML file for each project after a build
-src/
-  Pages/<Project>/       one folder per project
-    <Project>.tsx        the page layout, address, tags and images
-    strings.ts           the page's English and Dutch text
-  Pages/index.ts         the list of projects, in display order
-  Components/            menu bar, cards, specs, contact form, rich text
-  Views/                 the home page and the project page frame
-  hooks/                 language, theme, screen size and visit counting
-  i18n/strings.ts        interface and home page text in both languages
-  Context/Store.tsx      language and theme settings
-  App.css                colors and theme variables
-```
-
 ## Adding a project
 
 1. Put the photos in `public/images/<project>/` and run `npm run images`.
@@ -72,8 +49,3 @@ src/
 
 To show a code file, import it and add `{ code, language: "cpp" }` to the
 paragraphs, as the Metronome page does.
-
-## Dutch
-
-Dutch is off until its text is proofread. To turn it on, set `DUTCH_ENABLED`
-to `true` in `src/Context/Store.tsx`.
