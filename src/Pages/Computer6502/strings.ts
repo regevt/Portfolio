@@ -18,13 +18,13 @@ const en = {
     },
     title: "My 6502 Computer: From Breadboard to PCB",
     paragraphs: [
-        `After my 8-bit computer didn't work out, I switched to Ben Eater's other video series, [Build a 65c02-based computer from scratch](${YOUTUBE}). This time I bought the kit directly from [his site](${SITE}). By the end of the series I had a working computer with serial communication, running WozMon.`,
+        `After my 8-bit computer didn't work out, I switched to Ben Eater's other video series, [Build a 65c02-based computer from scratch](${YOUTUBE}). This time I bought the kit directly from [his site](${SITE}). By the end of the series I had a working computer with serial communication and a running WozMon.`,
     ],
     sections: [
         {
             title: "Moving to a PCB",
             paragraphs: [
-                "The series was excellent and very informative, but eventually I outgrew the breadboards and wanted to move the computer to a cleaner, more permanent PCB.",
+                "The series was excellent and very informative, but eventually I outgrew the breadboards and wanted to move the computer to a cleaner, more permanent setup.",
                 `With zero experience designing PCBs, I went looking online and found [mike42's PCB design](${MIKE}). It's similar to Ben's design in many ways, but it has several advantages:`,
                 [
                     "- Power regulation using a 5V linear regulator",
@@ -39,8 +39,8 @@ const en = {
         {
             title: "The software",
             paragraphs: [
-                `For the ROM, I went with [EhBASIC (Enhanced BASIC)](${BASIC}) instead of Ben's [MSBASIC](${MSBASIC}) or mike42's original software.`,
-                `Since then, of course, I've kept modifying it. It now works with my PS/2 keyboard and with my Raspberry Pi Pico–based VGA video card, which is based on the [JJ6502](${VGA}). It also has the beginnings of SD card support.`,
+                `For the low ROM, I went with [EhBASIC (Enhanced BASIC)](${BASIC}) instead of Ben's [MSBASIC](${MSBASIC}), and for the high ROM I left mike42's original software.`,
+                `Since then, of course, I've kept modifying it. It now works with my PS/2 keyboard (using an adapter from PS/2 to ASCII) and with my Raspberry Pi Pico–based VGA video card, which is based on the [JJ6502](${VGA}). It also has the beginnings of SD card support.`,
                 `The ROM code is [on GitHub](${GIT}).`,
             ],
         },
@@ -61,13 +61,13 @@ const nl: typeof en = {
     },
     title: "Mijn 6502-computer: van breadboard naar printplaat",
     paragraphs: [
-        `Nadat mijn 8-bitcomputer niet gelukt was, stapte ik over op de andere videoserie van Ben Eater, [Build a 65c02-based computer from scratch](${YOUTUBE}). Deze keer kocht ik de kit rechtstreeks via [zijn site](${SITE}). Aan het einde van de serie had ik een werkende computer met seriële communicatie, waarop WozMon draaide.`,
+        `Nadat mijn 8-bitcomputer niet gelukt was, stapte ik over op de andere videoserie van Ben Eater, [Build a 65c02-based computer from scratch](${YOUTUBE}). Deze keer kocht ik de kit rechtstreeks via [zijn site](${SITE}). Aan het einde van de serie had ik een werkende computer met seriële communicatie en een draaiende WozMon.`,
     ],
     sections: [
         {
             title: "Overstappen op een printplaat",
             paragraphs: [
-                "De serie was uitstekend en heel leerzaam, maar uiteindelijk was ik de breadboards ontgroeid en wilde ik de computer overzetten op een nettere, permanentere printplaat.",
+                "De serie was uitstekend en heel leerzaam, maar uiteindelijk was ik de breadboards ontgroeid en wilde ik de computer overzetten op een nettere, permanentere opstelling.",
                 `Omdat ik nul ervaring had met het ontwerpen van printplaten, ging ik online zoeken en vond ik [het printplaatontwerp van mike42](${MIKE}). Het lijkt in veel opzichten op het ontwerp van Ben, maar heeft een aantal voordelen:`,
                 [
                     "- Spanningsregeling met een lineaire 5V-regelaar",
@@ -82,8 +82,8 @@ const nl: typeof en = {
         {
             title: "De software",
             paragraphs: [
-                `Voor de ROM koos ik [EhBASIC (Enhanced BASIC)](${BASIC}) in plaats van Bens [MSBASIC](${MSBASIC}) of de originele software van mike42.`,
-                `Sindsdien ben ik er natuurlijk aan blijven sleutelen. Het werkt nu met mijn PS/2-toetsenbord en met mijn VGA-videokaart met een Raspberry Pi Pico, die gebaseerd is op de [JJ6502](${VGA}). Er is ook een begin gemaakt met ondersteuning voor SD-kaarten.`,
+                `Voor de lage ROM koos ik [EhBASIC (Enhanced BASIC)](${BASIC}) in plaats van Bens [MSBASIC](${MSBASIC}), en in de hoge ROM liet ik de originele software van mike42 staan.`,
+                `Sindsdien ben ik er natuurlijk aan blijven sleutelen. Het werkt nu met mijn PS/2-toetsenbord (via een adapter van PS/2 naar ASCII) en met mijn VGA-videokaart met een Raspberry Pi Pico, die gebaseerd is op de [JJ6502](${VGA}). Er is ook een begin gemaakt met ondersteuning voor SD-kaarten.`,
                 `De code van de ROM staat [op GitHub](${GIT}).`,
             ],
         },

@@ -61,7 +61,6 @@ export const Home: FC = () => {
                 <h2>{t("home.about")}</h2>
                 <div className="about-text">
                     <p>{t("home.about1")}</p>
-                    <p className="soft">{t("home.about2")}</p>
                 </div>
                 <div className="contact">
                     <span className="label">{t("home.elsewhere")}</span>

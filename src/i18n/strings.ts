@@ -13,10 +13,10 @@ const en = {
 
     "home.eyebrow": "Workshop log · {count} builds",
     "home.title": "A place for my projects",
-    "home.lede": "Projects in wood, 3D prints and electronics, each with the build, the materials, and the lessons I'd take into the next one.",
+    "home.lede": "Projects in wood, 3D prints and electronics, each with the build, the materials, and the lessons it taught me.",
     "home.filter": "Filter projects",
-    "home.about": "About",
-    "home.about1": "I'm Regev Tal-Snijder, a software developer, hobbyist woodworker and tinkerer. I started with a rotten balcony deck and kept going: planters, a dog bowl stand, breadboard computers and anything a 3D printer can make.",
+    "home.about": "About me",
+    "home.about1": "My name is Regev Tal-Snijder. I am a software developer, hobbyist woodworker and all-around tinkerer. When I moved into my quaint old Dutch house, I quickly took care of the old rotten balcony deck. After that I just kept going. With my tool shed and 3D printer I managed to create anything from dog bowl stands to bread board computers. On this page I log everything that went well and… less good.",
     "home.about2": "Most of these are first attempts. Each page says what went wrong as well as what worked.",
     "home.elsewhere": "Elsewhere",
 
@@ -62,10 +62,10 @@ const nl: Record<StringKey, string> = {
 
     "home.eyebrow": "Werkplaatslogboek · {count} projecten",
     "home.title": "Een plek voor mijn projecten",
-    "home.lede": "Projecten in hout, 3D-prints en elektronica, elk met het bouwproces, de materialen en de lessen die ik meeneem naar het volgende project.",
+    "home.lede": "Projecten in hout, 3D-prints en elektronica, elk met het bouwproces, de materialen en de lessen die het me leerde.",
     "home.filter": "Projecten filteren",
     "home.about": "Over mij",
-    "home.about1": "Ik ben Regev Tal-Snijder: softwareontwikkelaar, hobbyhoutbewerker en knutselaar. Het begon met een verrot balkonterras en daarna ben ik doorgegaan: plantenbakken, een voerstandaard voor de honden, breadboardcomputers en alles wat een 3D-printer kan maken.",
+    "home.about1": "Mijn naam is Regev Tal-Snijder. Ik ben softwareontwikkelaar, hobbyhoutbewerker en knutselaar in de breedste zin. Toen ik in mijn charmante oude Nederlandse huis trok, pakte ik al snel het oude, verrotte balkonterras aan. Daarna ben ik gewoon doorgegaan. Met mijn schuur vol gereedschap en mijn 3D-printer heb ik van alles gemaakt, van voerstandaards voor honden tot breadboardcomputers. Op deze pagina houd ik bij wat er goed ging en… wat minder goed ging.",
     "home.about2": "De meeste zijn eerste pogingen. Op elke pagina staat wat er misging en wat wel werkte.",
     "home.elsewhere": "Elders",
 

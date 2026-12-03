@@ -22,24 +22,24 @@ const en = {
         {
             title: "Planing, mitering and gluing",
             paragraphs: [
-                "First I ran the boards through my brand-new electric hand planer to clean them up. Then I cut 45-degree joints on every side, glued the box together and added the rim.",
+                "First I planed the boards using my brand-new electric hand planer to flatten them up. Then I cut 45-degree miter joints on every side, glued the box together and added the rim.",
             ],
         },
         {
             title: "Sand first, you idiot",
             paragraphs: [
-                "This is where I learned my first lesson. I went ahead without sanding, and only remembered I needed to sand before painting when it was already too late to do it the easy way. So it was elbow grease all the way.",
+                "This is where I learned my first lesson. I went ahead with the build without sanding the boards first, I only remembered I needed to sand before the painting when it was already too late to do it the easy way. So it was elbow grease all the way.",
             ],
         },
         {
             title: "The finish",
             paragraphs: [
-                "For paint, I used the dark grey that came with the new shed. All in all, I think it turned out quite well for a first woodworking project.",
+                "I used plastic liner to cover the inside and make the planter water-tite so the wood wont rot. For paint, I used the dark grey that came with the new shed, if it's good for the outdoor, it's good for a planter was my line of thinking. All in all, I think it turned out quite well for a first woodworking project.",
             ],
         },
     ],
     firstAlt: "The first planter",
-    secondTitle: "Let's try again, but different",
+    secondTitle: "Let's try again, but simpler",
     secondParagraphs: [
         "For the second planter I wanted a cleaner look. It was also a good excuse to try out my new plunge router.",
         "This time I skipped the paint and finished it with linseed oil instead. From what I understand, the oil should give the wood some protection against the wet soil inside.",
@@ -71,24 +71,24 @@ const nl: typeof en = {
         {
             title: "Schaven, verstek zagen en lijmen",
             paragraphs: [
-                "Eerst schaafde ik de planken schoon met mijn gloednieuwe elektrische handschaaf. Daarna zaagde ik alle zijden in verstek van 45 graden, lijmde ik de bak in elkaar en zette ik de rand erop.",
+                "Eerst schaafde ik de planken vlak met mijn gloednieuwe elektrische handschaaf. Daarna zaagde ik alle zijden in verstek van 45 graden, lijmde ik de bak in elkaar en zette ik de rand erop.",
             ],
         },
         {
             title: "Eerst schuren, sukkel",
             paragraphs: [
-                "Hier leerde ik mijn eerste les. Ik ging door zonder te schuren, en bedacht pas dat ik vóór het verven moest schuren toen het al te laat was om het op de makkelijke manier te doen. Het werd dus flink zwoegen met de hand.",
+                "Hier leerde ik mijn eerste les. Ik ging bouwen zonder de planken eerst te schuren, en bedacht pas dat ik vóór het verven moest schuren toen het al te laat was om het op de makkelijke manier te doen. Het werd dus flink zwoegen met de hand.",
             ],
         },
         {
             title: "De afwerking",
             paragraphs: [
-                "Als verf gebruikte ik het donkergrijs dat bij de nieuwe schuur zat. Al met al vind ik het best goed gelukt voor een eerste houtbewerkingsproject.",
+                "De binnenkant bekleedde ik met plastic folie om de bak waterdicht te maken, zodat het hout niet gaat rotten. Als verf gebruikte ik het donkergrijs dat bij de nieuwe schuur zat: als het goed is voor buiten, is het goed voor een plantenbak, dacht ik. Al met al vind ik het best goed gelukt voor een eerste houtbewerkingsproject.",
             ],
         },
     ],
     firstAlt: "De eerste plantenbak",
-    secondTitle: "Nog een keer, maar anders",
+    secondTitle: "Nog een keer, maar eenvoudiger",
     secondParagraphs: [
         "Voor de tweede plantenbak wilde ik een strakkere uitstraling. Het was ook een goed excuus om mijn nieuwe bovenfrees uit te proberen.",
         "Deze keer sloeg ik de verf over en werkte ik de bak af met lijnolie. Voor zover ik weet beschermt de olie het hout een beetje tegen de natte aarde erin.",

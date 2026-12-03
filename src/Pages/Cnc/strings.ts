@@ -15,14 +15,14 @@ const en = {
     },
     title: "Getting Started With CNC: My Upgraded 3018",
     paragraphs: [
-        `One of my hobbies is watching "making" channels on YouTube. For metalworking that's channels like [Artisan Makes](${ArtisanMakes}), [Alec Steele](${AlecSteele}) and [MH Anything](${MHAnything}). For woodworking it's [Stumpy Nubs](${StumpyNubs}) and [Scott Walsh](${ScottWalsh}), plus many more makers and DIYers. After watching so many of their videos, I reached the point where I wanted a CNC of my own to get my feet wet in the world of subtractive manufacturing.`,
+        `One of the things I do in my pass time is watching makers channels on YouTube. For metalworking that's channels like [Artisan Makes](${ArtisanMakes}), [Alec Steele](${AlecSteele}) and [MH Anything](${MHAnything}). For woodworking it's [Stumpy Nubs](${StumpyNubs}) and [Scott Walsh](${ScottWalsh}), plus many more makers and DIYers. After watching so many of their videos, I reached the point where I wanted a CNC of my own to get my feet wet in the world of subtractive manufacturing.`,
     ],
     sections: [
         {
             title: "Choosing a machine",
             paragraphs: [
                 "CNC machines are loud, messy and expensive. Since I didn't know whether I'd keep using it, I needed something small and cheap.",
-                "Back when I was shopping, YouTube was full of reviews of the Genmitsu 3018-PROVer, a beginner-level desktop CNC. It got good reviews, but it also cost more than the clones, sometimes a lot more. In the end I went with the VEVOR 3018 Pro.",
+                "Back when I was shopping, YouTube was full of reviews of the Genmitsu 3018-PROVer, a beginner-level desktop CNC. It got good reviews, but it also cost quit a bit more than it's clones, sometimes a lot more. In the end I went with the VEVOR 3018 Pro.",
             ],
         },
         {
@@ -33,6 +33,9 @@ const en = {
                     "- A 775 motor with a top speed of up to 10,000 RPM",
                     "- A frame made of aluminium extrusions and Delrin plastic",
                     "- Linear rods for the bed (10 mm) and the gantry (8 mm)",
+                    "- Three NEMA17 stepper motors",
+                    "- Lead screws for the the axis",
+                    "- Custom 24v main board with GRBL 1.1",
                 ].join("\n"),
             ],
         },
@@ -52,7 +55,7 @@ const en = {
                 [
                     "- **Gantry:** replaced with one I designed and 3D printed myself.",
                     "- **Motion:** the X-axis linear rods were swapped for linear rails.",
-                    "- **Motor:** replaced with the same type, but faster, and this time a name-brand one from Genmitsu (remember them from the reviews?).",
+                    "- **Spindle motor:** replaced with the same type, but faster, and this time a name-brand one from Genmitsu (remember them from the reviews?).",
                     "- **Work area:** to get a bit more room, I reused the aluminium extrusions from my old Ender S3 Pro, bringing the machine to 30 × 22 cm.",
                 ].join("\n"),
             ],
@@ -86,14 +89,14 @@ const nl: typeof en = {
     },
     title: "Beginnen met CNC: mijn verbeterde 3018",
     paragraphs: [
-        `Een van mijn hobby's is het kijken naar "maak"-kanalen op YouTube. Voor metaalbewerking zijn dat kanalen als [Artisan Makes](${ArtisanMakes}), [Alec Steele](${AlecSteele}) en [MH Anything](${MHAnything}). Voor houtbewerking zijn het [Stumpy Nubs](${StumpyNubs}) en [Scott Walsh](${ScottWalsh}), en nog veel meer makers en doe-het-zelvers. Na zoveel van hun video's kwam ik op het punt dat ik zelf een CNC wilde, om kennis te maken met de wereld van het verspanen.`,
+        `In mijn vrije tijd kijk ik graag naar makerkanalen op YouTube. Voor metaalbewerking zijn dat kanalen als [Artisan Makes](${ArtisanMakes}), [Alec Steele](${AlecSteele}) en [MH Anything](${MHAnything}). Voor houtbewerking zijn het [Stumpy Nubs](${StumpyNubs}) en [Scott Walsh](${ScottWalsh}), en nog veel meer makers en doe-het-zelvers. Na zoveel van hun video's kwam ik op het punt dat ik zelf een CNC wilde, om kennis te maken met de wereld van het verspanen.`,
     ],
     sections: [
         {
             title: "Een machine kiezen",
             paragraphs: [
                 "CNC-machines zijn luid, rommelig en duur. Omdat ik niet wist of ik hem zou blijven gebruiken, had ik iets kleins en goedkoops nodig.",
-                "Toen ik op zoek was, stond YouTube vol met reviews van de Genmitsu 3018-PROVer, een desktop-CNC voor beginners. Die kreeg goede reviews, maar was ook duurder dan de klonen, soms zelfs veel duurder. Uiteindelijk koos ik voor de VEVOR 3018 Pro.",
+                "Toen ik op zoek was, stond YouTube vol met reviews van de Genmitsu 3018-PROVer, een desktop-CNC voor beginners. Die kreeg goede reviews, maar was ook flink duurder dan de klonen, soms zelfs heel veel duurder. Uiteindelijk koos ik voor de VEVOR 3018 Pro.",
             ],
         },
         {
@@ -104,6 +107,9 @@ const nl: typeof en = {
                     "- Een 775-motor met een topsnelheid tot 10.000 toeren per minuut",
                     "- Een frame van aluminium profielen en delrin (kunststof)",
                     "- Geleidestangen voor het bed (10 mm) en de gantry (8 mm)",
+                    "- Drie NEMA17-stappenmotoren",
+                    "- Draadspindels voor de assen",
+                    "- Een speciaal 24V-moederbord met GRBL 1.1",
                 ].join("\n"),
             ],
         },
@@ -123,7 +129,7 @@ const nl: typeof en = {
                 [
                     "- **Gantry:** vervangen door een die ik zelf heb ontworpen en 3D-geprint.",
                     "- **Beweging:** de geleidestangen van de X-as zijn vervangen door lineaire rails.",
-                    "- **Motor:** vervangen door hetzelfde type, maar sneller, en deze keer van een A-merk, Genmitsu (weet je nog, van de reviews?).",
+                    "- **Spindelmotor:** vervangen door hetzelfde type, maar sneller, en deze keer van een A-merk, Genmitsu (weet je nog, van de reviews?).",
                     "- **Werkgebied:** om wat meer ruimte te krijgen, heb ik de aluminium profielen van mijn oude Ender S3 Pro hergebruikt. De machine is nu 30 × 22 cm.",
                 ].join("\n"),
             ],

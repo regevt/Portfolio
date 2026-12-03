@@ -24,8 +24,8 @@ const en = {
         {
             title: "Not every project succeeds",
             paragraphs: [
-                "Sourcing the parts myself came at a price. I quickly discovered that not all 74xx chips are the same: different types of the same chip can behave differently.",
-                "In the end I ran into a problem with the counter that I just couldn't solve. After a lot of trying, I decided to call it quits on this one and move on to a new project: a 6502 computer.",
+                "Sourcing the parts myself was cheeper but came at a price. I quickly discovered that not all 74xx chips are the same: different types of the same chip can behave differently.",
+                "In the end I ran into a problem with the counter that I just couldn't solve. After a lot of trying, I decided to call it quits and move on to a new project: a 6502 computer.",
             ],
         },
     ],
@@ -57,8 +57,8 @@ const nl: typeof en = {
         {
             title: "Niet elk project lukt",
             paragraphs: [
-                "Dat ik de onderdelen zelf bij elkaar zocht, had een prijs. Ik ontdekte al snel dat niet alle 74xx-chips hetzelfde zijn: verschillende typen van dezelfde chip kunnen zich anders gedragen.",
-                "Uiteindelijk liep ik tegen een probleem met de teller aan dat ik maar niet opgelost kreeg. Na veel proberen besloot ik met dit project te stoppen en door te gaan met een nieuw project: een 6502-computer.",
+                "De onderdelen zelf bij elkaar zoeken was goedkoper, maar het had ook een prijs. Ik ontdekte al snel dat niet alle 74xx-chips hetzelfde zijn: verschillende typen van dezelfde chip kunnen zich anders gedragen.",
+                "Uiteindelijk liep ik tegen een probleem met de teller aan dat ik maar niet opgelost kreeg. Na veel proberen besloot ik ermee te stoppen en door te gaan met een nieuw project: een 6502-computer.",
             ],
         },
     ],
