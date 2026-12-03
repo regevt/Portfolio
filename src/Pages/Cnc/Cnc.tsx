@@ -42,9 +42,12 @@ export const Cnc: FC = () => {
                 {s.sections[2].paragraphs.map((text, i) => <RichText key={i} text={text} />)}
             </section>
 
-            <video controls muted playsInline preload="metadata" src="/images/cnc/IMG_0938.MOV" />
+            <video controls muted playsInline preload="metadata" src="/images/cnc/IMG_0938.mp4" />
             <img alt={s.engravingAlt} src="/images/cnc/IMG_0939.JPG" />
-            <video controls muted playsInline preload="metadata" src="/images/cnc/IMG_0971.MOV" />
+            <video controls muted playsInline preload="metadata">
+                <source src="/images/cnc/IMG_0971.webm" type="video/webm" />
+                <source src="/images/cnc/IMG_0971.mp4" type="video/mp4" />
+            </video>
             {s.upgradeSections.map(section => (
                 <section key={section.title}>
                     <h2 className="title">{section.title}</h2>
